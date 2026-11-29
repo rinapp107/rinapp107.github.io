@@ -1,9 +1,61 @@
 {
- "generated": "2026-11-25T10:57:44.941Z",
+ "generated": "2026-11-29T08:58:31.626Z",
  "repo": "zentea-qlch",
- "appVer": "261125full45",
+ "appVer": "261129pha46",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "8352db2",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-11-29T15:58:09+07:00",
+   "message": "Deploy: Quan ao pha tra sua nhu that + goc can khi thao tac + goc sau lung [loai:Deploy] [tokens:3000] [ver:261129pha46]",
+   "loai": "Deploy",
+   "tokens": 3000,
+   "ver": "261129pha46",
+   "files": 2,
+   "additions": 4,
+   "deletions": 4
+  },
+  {
+   "hash": "254c854",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-11-26T20:48:17+07:00",
+   "message": "Quan ao: goc can khi thao tac o may (camera luot vao cho tay lam nhu GTA, xong luot ve) [loai:Thêm tính năng] [tokens:25000] [ver:261125full45]",
+   "loai": "Thêm tính năng",
+   "tokens": 25000,
+   "ver": "261125full45",
+   "files": 3,
+   "additions": 73,
+   "deletions": 36
+  },
+  {
+   "hash": "d2af1f6",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-11-26T09:41:35+07:00",
+   "message": "Quan ao: pha tra sua nhu that theo video (may duong ZOR, rot tra vao ca dong, can bot sua 30g, binh thuy nuoc nong + khuay, do ly, voi hoi danh nong) [loai:Thêm tính năng] [tokens:30000] [ver:261125full45]",
+   "loai": "Thêm tính năng",
+   "tokens": 30000,
+   "ver": "261125full45",
+   "files": 6,
+   "additions": 207,
+   "deletions": 29
+  },
+  {
+   "hash": "1d3fa14",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-11-25T18:01:28+07:00",
+   "message": "Quan ao: goc nhin sau lung (camera sat sau vai, keo xoay, lan chuot xa gan, phim B, dien thoai nut Goc nhin doi vong) [loai:Thêm tính năng] [tokens:8000] [ver:261125full45]",
+   "loai": "Thêm tính năng",
+   "tokens": 8000,
+   "ver": "261125full45",
+   "files": 3,
+   "additions": 65,
+   "deletions": 29
+  },
   {
    "hash": "c70906c",
    "agent": "Claude Code",
@@ -6451,58 +6503,6 @@
    "files": 5,
    "additions": 9,
    "deletions": 19
-  },
-  {
-   "hash": "9ae06fe",
-   "agent": "Codex",
-   "author": "Codex",
-   "date": "2026-07-28T23:59:32+07:00",
-   "message": "Nang cap 3 ban nhap toan thang LLV [loai:Them tinh nang] [tokens:18000] [ver:260728llvdraft3]",
-   "loai": "Them tinh nang",
-   "tokens": 18000,
-   "ver": "260728llvdraft3",
-   "files": 5,
-   "additions": 521,
-   "deletions": 46
-  },
-  {
-   "hash": "37448ab",
-   "agent": "Codex",
-   "author": "Codex",
-   "date": "2026-07-28T20:50:38+07:00",
-   "message": "Thêm highlight bảng Thiết bị DC [loai:Thêm tính năng] [tokens:6500] [ver:260728drequiphover1]",
-   "loai": "Thêm tính năng",
-   "tokens": 6500,
-   "ver": "260728drequiphover1",
-   "files": 5,
-   "additions": 68,
-   "deletions": 11
-  },
-  {
-   "hash": "2412ab8",
-   "agent": "Codex",
-   "author": "Codex",
-   "date": "2026-07-28T20:32:27+07:00",
-   "message": "Thêm người kiểm thiết bị theo ngày và ca [loai:Thêm tính năng] [tokens:18000] [ver:260728drchecker1]",
-   "loai": "Thêm tính năng",
-   "tokens": 18000,
-   "ver": "260728drchecker1",
-   "files": 5,
-   "additions": 115,
-   "deletions": 12
-  },
-  {
-   "hash": "c103c4b",
-   "agent": "Codex",
-   "author": "Codex",
-   "date": "2026-07-28T20:05:25+07:00",
-   "message": "Ghi nhận kết quả sửa 20 ô LLV [loai:Fix bug] [tokens:2000] [ver:260728llvrecover1]",
-   "loai": "Fix bug",
-   "tokens": 2000,
-   "ver": "260728llvrecover1",
-   "files": 1,
-   "additions": 1,
-   "deletions": 1
   }
  ]
 }
