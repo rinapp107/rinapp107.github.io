@@ -1,9 +1,48 @@
 {
- "generated": "2026-11-30T06:08:20.514Z",
+ "generated": "2026-11-30T07:10:17.960Z",
  "repo": "zentea-qlch",
- "appVer": "261130ke47",
+ "appVer": "261130cua48",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "1238e73",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-11-30T14:09:54+07:00",
+   "message": "Deploy: Quan ao sua mat cua ra vao + cot ke sach + tu nuoc, cat tuong dung buc chan, thu gon phim dien thoai [loai:Deploy] [tokens:3000] [ver:261130cua48]",
+   "loai": "Deploy",
+   "tokens": 3000,
+   "ver": "261130cua48",
+   "files": 2,
+   "additions": 4,
+   "deletions": 4
+  },
+  {
+   "hash": "f6d3c67",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-11-30T14:02:27+07:00",
+   "message": "Quan ao: sua mat cua ra vao + cot ke sach + tu nuoc (bi chu thich nuot dong FIXED), cat tuong chi ha buc tuong chan giua camera va nhan vat [loai:Fix bug] [tokens:10000] [ver:261130ke47]",
+   "loai": "Fix bug",
+   "tokens": 10000,
+   "ver": "261130ke47",
+   "files": 3,
+   "additions": 13,
+   "deletions": 5
+  },
+  {
+   "hash": "7cfdddc",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-11-30T13:40:56+07:00",
+   "message": "Quan ao: thu gon phim dien thoai - can xoay + nut tron nho lai, nut tuong tac xep sat day, bang thao tac len tren, chat duoi can xoay [loai:Fix bug] [tokens:8000] [ver:261130ke47]",
+   "loai": "Fix bug",
+   "tokens": 8000,
+   "ver": "261130ke47",
+   "files": 2,
+   "additions": 28,
+   "deletions": 0
+  },
   {
    "hash": "b6fa5c1",
    "agent": "Claude Code",
@@ -6464,45 +6503,6 @@
    "files": 1,
    "additions": 102,
    "deletions": 2
-  },
-  {
-   "hash": "11334ff",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-07-30T15:12:36+07:00",
-   "message": "Phân Ca: hết lag auto-sync từ LLV - debounce ghi localStorage/server + không render full bảng khi tab đóng [loai:Fix bug] [tokens:6000] [ver:260730pclag1]",
-   "loai": "Fix bug",
-   "tokens": 6000,
-   "ver": "260730pclag1",
-   "files": 3,
-   "additions": 15,
-   "deletions": 15
-  },
-  {
-   "hash": "b786407",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-07-30T13:22:15+07:00",
-   "message": "LLV: sửa mất ô ca (lưu fire-and-forget nuốt lỗi) - chờ xác nhận, giữ dirty khi lỗi để không bị auto-refresh đè [loai:Fix bug] [tokens:9000] [ver:260730savefix1]",
-   "loai": "Fix bug",
-   "tokens": 9000,
-   "ver": "260730savefix1",
-   "files": 3,
-   "additions": 18,
-   "deletions": 7
-  },
-  {
-   "hash": "45086da",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-07-29T21:55:53+07:00",
-   "message": "LLV: icon/badge thử việc luôn hiện (rút badge còn TV + giới hạn bề rộng tên, không bị cắt) [loai:Fix bug] [tokens:5000] [ver:260729tvicon1]",
-   "loai": "Fix bug",
-   "tokens": 5000,
-   "ver": "260729tvicon1",
-   "files": 3,
-   "additions": 5,
-   "deletions": 5
   }
  ]
 }
