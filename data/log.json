@@ -1,9 +1,35 @@
 {
- "generated": "2026-11-30T07:10:17.960Z",
+ "generated": "2026-11-30T07:24:18.870Z",
  "repo": "zentea-qlch",
- "appVer": "261130cua48",
+ "appVer": "261130lau49",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "6753fa5",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-11-30T14:23:57+07:00",
+   "message": "Deploy: Quan ao camera len cao tu an lau 2 khi nhan vat o tang tret [loai:Deploy] [tokens:2000] [ver:261130lau49]",
+   "loai": "Deploy",
+   "tokens": 2000,
+   "ver": "261130lau49",
+   "files": 2,
+   "additions": 4,
+   "deletions": 4
+  },
+  {
+   "hash": "6b96bee",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-11-30T14:21:36+07:00",
+   "message": "Quan ao: dang vao vai o tang tret thi camera len cao tu an lau 2 (khong de san lau 2 che nhan vat) [loai:Fix bug] [tokens:4000] [ver:261130cua48]",
+   "loai": "Fix bug",
+   "tokens": 4000,
+   "ver": "261130cua48",
+   "files": 2,
+   "additions": 4,
+   "deletions": 1
+  },
   {
    "hash": "1238e73",
    "agent": "Claude Code",
@@ -6477,32 +6503,6 @@
    "files": 3,
    "additions": 5,
    "deletions": 5
-  },
-  {
-   "hash": "be08cea",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-07-31T13:52:30+07:00",
-   "message": "LLV: marker cảnh báo không đè cột trái sticky khi kéo ngang (nhốt marker bằng z-index:0 trên ô) [loai:Fix bug] [tokens:3000] [ver:260730zfix1]",
-   "loai": "Fix bug",
-   "tokens": 3000,
-   "ver": "260730zfix1",
-   "files": 3,
-   "additions": 5,
-   "deletions": 5
-  },
-  {
-   "hash": "a214bf0",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-07-31T13:21:42+07:00",
-   "message": "Zalo NK: QCC thiếu ca thì tự tra ca từ LLV chi nhánh, không có mới hỏi lại (thay vì bỏ im lặng) [loai:Fix bug] [tokens:7000] [ver:260730qccllv1]",
-   "loai": "Fix bug",
-   "tokens": 7000,
-   "ver": "260730qccllv1",
-   "files": 1,
-   "additions": 102,
-   "deletions": 2
   }
  ]
 }
