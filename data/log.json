@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-02T02:24:07.180Z",
+ "generated": "2026-12-02T02:24:27.214Z",
  "repo": "zentea-qlch",
  "appVer": "261202day52",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "c2ef0fc",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-02T09:23:58+07:00",
+   "message": "Rintool: giu LF cho script .sh [loai:Config] [tokens:500] [ver:261202day52]",
+   "loai": "Config",
+   "tokens": 500,
+   "ver": "261202day52",
+   "files": 1,
+   "additions": 2,
+   "deletions": 0
+  },
   {
    "hash": "06f1632",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 13,
    "deletions": 6
-  },
-  {
-   "hash": "f424d41",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-02T14:52:19+07:00",
-   "message": "Zalo NK: sửa về sớm/đi trễ - tin bổ sung ca cụ thể gửi sau bị bỏ qua (dupKey dùng r.ca lịch mặc định thay caTre) -> giờ enrich vào nháp cũ + xác nhận, thêm về sớm/đi trễ/xin nghỉ vào tin hỏi lại [loai:Fix bug] [tokens:6000] [ver:260802vesomdup1]",
-   "loai": "Fix bug",
-   "tokens": 6000,
-   "ver": "260802vesomdup1",
-   "files": 1,
-   "additions": 45,
-   "deletions": 2
   }
  ]
 }
