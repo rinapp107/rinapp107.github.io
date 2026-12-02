@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-02T15:22:08.938Z",
+ "generated": "2026-12-02T15:27:36.180Z",
  "repo": "zentea-qlch",
- "appVer": "261202xc53",
+ "appVer": "261202xc54",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "f3af992",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-02T22:27:14+07:00",
+   "message": "Xem chung: tu so trang thai trinh phat voi phong moi giay (dung luc dang tai khong co su kien), khach tu dung thi chay lai theo phong [loai:Fix bug] [tokens:8000] [ver:261202xc54]",
+   "loai": "Fix bug",
+   "tokens": 8000,
+   "ver": "261202xc54",
+   "files": 3,
+   "additions": 16,
+   "deletions": 4
+  },
   {
    "hash": "f06f5c9",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 4,
    "additions": 32,
    "deletions": 3
-  },
-  {
-   "hash": "e26af71",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-04T16:59:13+07:00",
-   "message": "Phân Ca: Import từ LLV gán loại ca 'Hỗ Trợ' cho NV đứng ở NHÓM HỖ TRỢ (llv-sup*) - toàn hệ thống, ca hỗ trợ tính vào tăng cường thay vì chính thức; người làm thế ca hỗ trợ tự thừa hưởng qua _shiftLoaiAt [loai:Thêm tính năng] [tokens:2500] [ver:260804hotroall1]",
-   "loai": "Thêm tính năng",
-   "tokens": 2500,
-   "ver": "260804hotroall1",
-   "files": 3,
-   "additions": 11,
-   "deletions": 7
   }
  ]
 }
