@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-02T02:16:59.702Z",
+ "generated": "2026-12-02T02:24:07.180Z",
  "repo": "zentea-qlch",
  "appVer": "261202day52",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "06f1632",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-02T09:23:42+07:00",
+   "message": "Rintool: dua tien ich Chrome vao kho (rintool/), ban moi nhat co the Zalo 2 cot, gui anh, emoji, tha cam xuc, thanh bao canh nut R, nhan tin tuc thi [loai:Config] [tokens:20000] [ver:261202day52]",
+   "loai": "Config",
+   "tokens": 20000,
+   "ver": "261202day52",
+   "files": 128,
+   "additions": 31282,
+   "deletions": 0
+  },
   {
    "hash": "ca7c6c3",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 45,
    "deletions": 2
-  },
-  {
-   "hash": "233ee49",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-01T14:28:33+07:00",
-   "message": "Kiểm tra thiết bị: nâng cấp UI mượt/xịn hơn - nút nhấc nhẹ, shadow cột đóng băng, scrollbar gradient xanh, focus ring ô nhập, pop nảy khi tick, fade-in [loai:Thêm tính năng] [tokens:4000] [ver:260801deqpolish1]",
-   "loai": "Thêm tính năng",
-   "tokens": 4000,
-   "ver": "260801deqpolish1",
-   "files": 3,
-   "additions": 11,
-   "deletions": 12
   }
  ]
 }
