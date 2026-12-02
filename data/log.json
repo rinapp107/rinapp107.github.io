@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-02T15:27:36.180Z",
+ "generated": "2026-12-02T15:45:38.156Z",
  "repo": "zentea-qlch",
- "appVer": "261202xc54",
+ "appVer": "261202xc55",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "4aea048",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-02T22:45:17+07:00",
+   "message": "Xem chung: tim bai YouTube ngay trong phong (API key neu co, khong thi doc trang tim kiem), nut Phat/Them [loai:Thêm tính năng] [tokens:25000] [ver:261202xc55]",
+   "loai": "Thêm tính năng",
+   "tokens": 25000,
+   "ver": "261202xc55",
+   "files": 6,
+   "additions": 134,
+   "deletions": 13
+  },
   {
    "hash": "f3af992",
    "agent": "Claude Code",
@@ -6489,19 +6502,6 @@
    "ver": "260805offx1",
    "files": 3,
    "additions": 6,
-   "deletions": 3
-  },
-  {
-   "hash": "12e6df2",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-05T10:01:38+07:00",
-   "message": "Nhân Viên: fix danh sách trống ở cn16 - 1 NV chỉ có hoTen (thiếu name, vd NV phục hồi từ backup) làm e.name.replace throw sập cả list. Chuẩn hoá name<-hoTen lúc load + bọc try/catch mỗi dòng (1 NV lỗi không sập bảng) + thêm console job cn16-emp-check [loai:Fix bug] [tokens:4000] [ver:260805empfix1]",
-   "loai": "Fix bug",
-   "tokens": 4000,
-   "ver": "260805empfix1",
-   "files": 4,
-   "additions": 32,
    "deletions": 3
   }
  ]
