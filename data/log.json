@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-01T17:04:53.653Z",
+ "generated": "2026-12-02T02:16:59.702Z",
  "repo": "zentea-qlch",
- "appVer": "261202dk51",
+ "appVer": "261202day52",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "ca7c6c3",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-02T09:16:36+07:00",
+   "message": "Zalo AI: duong day tin tuc thi /api/zth/chat/luong (SSE) cho Rintool bao tin ngay [loai:Thêm tính năng] [tokens:60000] [ver:261202day52]",
+   "loai": "Thêm tính năng",
+   "tokens": 60000,
+   "ver": "261202day52",
+   "files": 4,
+   "additions": 34,
+   "deletions": 3
+  },
   {
    "hash": "94f860e",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 11,
    "deletions": 12
-  },
-  {
-   "hash": "abc8d6f",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-01T13:23:06+07:00",
-   "message": "Xuất Thống Kê LLV: sửa ngày lệch -1 (dùng Date.UTC thay giờ local +7, ExcelJS ghi theo UTC) [loai:Fix bug] [tokens:2500] [ver:260731datefix1]",
-   "loai": "Fix bug",
-   "tokens": 2500,
-   "ver": "260731datefix1",
-   "files": 3,
-   "additions": 9,
-   "deletions": 7
   }
  ]
 }
