@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-02T02:33:11.420Z",
+ "generated": "2026-12-02T02:44:15.974Z",
  "repo": "zentea-qlch",
  "appVer": "261202day52",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "bbf64f8",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-02T09:43:50+07:00",
+   "message": "Rintool: hieu ung chuot Rong bay uon luon theo con tro [loai:Thêm tính năng] [tokens:30000] [ver:261202day52]",
+   "loai": "Thêm tính năng",
+   "tokens": 30000,
+   "ver": "261202day52",
+   "files": 3,
+   "additions": 252,
+   "deletions": 1
+  },
   {
    "hash": "7ed547c",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 2,
    "deletions": 2
-  },
-  {
-   "hash": "cffe532",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-03T17:44:53+07:00",
-   "message": "Zalo NK: tin phản hồi \"sai cú pháp/thiếu thông tin\" thêm VÍ DỤ đúng mẫu theo mã chi nhánh (VVN12/NTMK12/PXL12); xác nhận đã bật cho cn15 qua ZALO_AUTOREPLY_BRANCH_SET [loai:Thêm tính năng] [tokens:1500] [ver:260803vvnclarify1]",
-   "loai": "Thêm tính năng",
-   "tokens": 1500,
-   "ver": "260803vvnclarify1",
-   "files": 1,
-   "additions": 6,
-   "deletions": 3
   }
  ]
 }
