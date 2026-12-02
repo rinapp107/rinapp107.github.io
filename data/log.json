@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-02T14:35:50.588Z",
+ "generated": "2026-12-02T14:48:57.893Z",
  "repo": "zentea-qlch",
  "appVer": "261202day52",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "f10149b",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-02T21:48:34+07:00",
+   "message": "Rintool: Google + YouTube mo ngay trong bang (declarativeNetRequestWithHostAccess go chan khung chi cho khung Rintool), bo khoa YouTube [loai:Thêm tính năng] [tokens:40000] [ver:261202day52]",
+   "loai": "Thêm tính năng",
+   "tokens": 40000,
+   "ver": "261202day52",
+   "files": 8,
+   "additions": 106,
+   "deletions": 84
+  },
   {
    "hash": "87659af",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 21,
    "deletions": 6
-  },
-  {
-   "hash": "0042940",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-04T15:48:33+07:00",
-   "message": "LLV marker \"Ca đã điều chỉnh\": bỏ hiển thị ở ô KHÔNG có ca (lịch gốc + Phân Ca đều trống) - vd nhờ làm thế CA3 thì ô CA12 lúc NV off không hiện nữa, chỉ hiện đúng ca-group bị ảnh hưởng [loai:Fix bug] [tokens:2000] [ver:260804marker1]",
-   "loai": "Fix bug",
-   "tokens": 2000,
-   "ver": "260804marker1",
-   "files": 3,
-   "additions": 6,
-   "deletions": 3
   }
  ]
 }
