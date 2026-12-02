@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-02T14:48:57.893Z",
+ "generated": "2026-12-02T15:22:08.938Z",
  "repo": "zentea-qlch",
- "appVer": "261202day52",
+ "appVer": "261202xc53",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "f06f5c9",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-02T22:21:44+07:00",
+   "message": "Xem chung GD1: link moi /?xc=MA xem YouTube dong bo, chat + cam xuc, hang cho, nguoi trong phong, chu phong trao quyen; Rintool nut Xem chung [loai:Thêm tính năng] [tokens:120000] [ver:261202xc53]",
+   "loai": "Thêm tính năng",
+   "tokens": 120000,
+   "ver": "261202xc53",
+   "files": 13,
+   "additions": 655,
+   "deletions": 6
+  },
   {
    "hash": "f10149b",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 11,
    "deletions": 7
-  },
-  {
-   "hash": "4061d4d",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-04T16:01:59+07:00",
-   "message": "NK sync Phân Ca: người làm thế 1 ca HỖ TRỢ giờ nhận đúng loại ca 'Hỗ Trợ' - giữ đúng loại gốc thay vì ép 'Tăng Cường' + thêm Signal ghi chú \"ca ... hỗ trợ\" (_nkNoteSaysHoTro, chặn nhầm \"nhờ hỗ trợ\") [loai:Thêm tính năng] [tokens:3000] [ver:260804hotro1]",
-   "loai": "Thêm tính năng",
-   "tokens": 3000,
-   "ver": "260804hotro1",
-   "files": 3,
-   "additions": 21,
-   "deletions": 6
   }
  ]
 }
