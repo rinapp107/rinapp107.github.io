@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-02T03:12:43.556Z",
+ "generated": "2026-12-02T07:18:09.003Z",
  "repo": "zentea-qlch",
  "appVer": "261202day52",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "9ad8194",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-02T14:17:45+07:00",
+   "message": "Rintool: rong ve chi tiet + bam chuot rong phun lua/nuoc/gio, tia set danh cho bam + nut kinh [loai:Thêm tính năng] [tokens:45000] [ver:261202day52]",
+   "loai": "Thêm tính năng",
+   "tokens": 45000,
+   "ver": "261202day52",
+   "files": 4,
+   "additions": 523,
+   "deletions": 139
+  },
   {
    "hash": "18deeac",
    "agent": "Claude Code",
@@ -6489,19 +6502,6 @@
    "ver": "260803nkcatt1",
    "files": 3,
    "additions": 40,
-   "deletions": 3
-  },
-  {
-   "hash": "2181c2d",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-03T19:24:30+07:00",
-   "message": "LLV Vệ Sinh: thêm \"Lặp tuần\" - cài lịch 1 tuần rồi nhân bản theo thứ cho các tuần còn lại đến hết tháng (modal chọn tuần mẫu + tùy chọn chép người phân công, giữ nguyên tuần mẫu, reset tình trạng) [loai:Thêm tính năng] [tokens:4500] [ver:260803vesinhrepeat1]",
-   "loai": "Thêm tính năng",
-   "tokens": 4500,
-   "ver": "260803vesinhrepeat1",
-   "files": 3,
-   "additions": 114,
    "deletions": 3
   }
  ]
