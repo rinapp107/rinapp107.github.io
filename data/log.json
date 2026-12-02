@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-02T07:19:17.541Z",
+ "generated": "2026-12-02T14:35:50.588Z",
  "repo": "zentea-qlch",
  "appVer": "261202day52",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "87659af",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-02T21:35:25+07:00",
+   "message": "Rintool: the Tim - Google cua so nho, YouTube tim + khung phat noi nho giay dang xem, Hoi AI Gemini co tra Google [loai:Thêm tính năng] [tokens:60000] [ver:261202day52]",
+   "loai": "Thêm tính năng",
+   "tokens": 60000,
+   "ver": "261202day52",
+   "files": 8,
+   "additions": 412,
+   "deletions": 1
+  },
   {
    "hash": "c060f6b",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 6,
    "deletions": 3
-  },
-  {
-   "hash": "050b200",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-04T13:17:15+07:00",
-   "message": "Phân Ca: sửa loại ca \"giothuviec\"/Thử Việc còn dính tháng sau - bulk import LLV giờ kiểm tvMonth (như single-cell), restore không giữ CT/TV cũ nữa (để thử việc-theo-tháng quyết định) [loai:Fix bug] [tokens:3000] [ver:260804tvmonth1]",
-   "loai": "Fix bug",
-   "tokens": 3000,
-   "ver": "260804tvmonth1",
-   "files": 3,
-   "additions": 13,
-   "deletions": 6
   }
  ]
 }
