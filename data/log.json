@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-03T04:02:20.232Z",
+ "generated": "2026-12-03T04:36:49.832Z",
  "repo": "zentea-qlch",
- "appVer": "261202xc55",
+ "appVer": "261203yt56",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "237a14b",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-03T11:36:27+07:00",
+   "message": "Xem chung: o dan khoa YouTube trong Cai dat (chi quan tri), may chu thu khoa truoc khi luu [loai:Thêm tính năng] [tokens:20000] [ver:261203yt56]",
+   "loai": "Thêm tính năng",
+   "tokens": 20000,
+   "ver": "261203yt56",
+   "files": 5,
+   "additions": 84,
+   "deletions": 5
+  },
   {
    "hash": "04e5e70",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 4,
    "additions": 34,
    "deletions": 3
-  },
-  {
-   "hash": "0e7e7d3",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-06T00:17:29+07:00",
-   "message": "Auth: cổng \"Đăng nhập theo cửa hàng\" khóa NV đã nghỉ việc - /auth/store-staff ẩn tên NV nghỉ khỏi dropdown + /auth/store-login chặn login (403), dùng helper _empQuitAsOfToday (status + ngày nghỉ đã qua); đồng bộ /llv/pin/verify dùng chung helper [loai:Fix bug] [tokens:4000] [ver:260806quitlogin1]",
-   "loai": "Fix bug",
-   "tokens": 4000,
-   "ver": "260806quitlogin1",
-   "files": 1,
-   "additions": 34,
-   "deletions": 9
   }
  ]
 }
