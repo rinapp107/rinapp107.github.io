@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-03T04:36:49.832Z",
+ "generated": "2026-12-03T05:22:56.575Z",
  "repo": "zentea-qlch",
  "appVer": "261203yt56",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "76f4ef6",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-03T12:22:33+07:00",
+   "message": "Lenh /d va /wip thanh skill that cua Claude Code; bo git add -A trong luat [loai:Config] [tokens:25000] [ver:261203yt56]",
+   "loai": "Config",
+   "tokens": 25000,
+   "ver": "261203yt56",
+   "files": 4,
+   "additions": 79,
+   "deletions": 3
+  },
   {
    "hash": "237a14b",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 23,
    "deletions": 7
-  },
-  {
-   "hash": "ec8f35f",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-08T13:11:53+07:00",
-   "message": "NV đã xóa vẫn hiện ở cổng đăng nhập cửa hàng: (1) xóa NV giờ dọn luôn PIN (confirmDeleteEmployee gọi /llv/pin/delete), (2) console job cn16-pin-clean-orphans dọn PIN mồ côi hiện có (PIN không còn record NV) [loai:Fix bug] [tokens:3000] [ver:260806delpin1]",
-   "loai": "Fix bug",
-   "tokens": 3000,
-   "ver": "260806delpin1",
-   "files": 4,
-   "additions": 34,
-   "deletions": 3
   }
  ]
 }
