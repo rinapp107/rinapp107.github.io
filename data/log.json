@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-02T15:45:38.156Z",
+ "generated": "2026-12-03T03:48:26.098Z",
  "repo": "zentea-qlch",
  "appVer": "261202xc55",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "5a8234c",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-03T10:48:05+07:00",
+   "message": "Quy trinh agent: /wip khong tu deploy len web that, bo tu dong merge PR @claude [loai:Config] [tokens:30000] [ver:261202xc55]",
+   "loai": "Config",
+   "tokens": 30000,
+   "ver": "261202xc55",
+   "files": 4,
+   "additions": 16,
+   "deletions": 20
+  },
   {
    "hash": "4aea048",
    "agent": "Claude Code",
@@ -6489,19 +6502,6 @@
    "ver": "260805lock1",
    "files": 4,
    "additions": 50,
-   "deletions": 3
-  },
-  {
-   "hash": "cf99cf3",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-05T10:11:02+07:00",
-   "message": "LLV: Super Admin bỏ qua mọi giới hạn off khi điền X (số off/ngày, ngày lễ, cuối tuần, vị trí tối thiểu) - toàn quyền xếp lịch; giới hạn off vẫn giữ cho luồng NV tự đăng ký nghỉ [loai:Thêm tính năng] [tokens:1500] [ver:260805offx1]",
-   "loai": "Thêm tính năng",
-   "tokens": 1500,
-   "ver": "260805offx1",
-   "files": 3,
-   "additions": 6,
    "deletions": 3
   }
  ]
