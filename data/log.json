@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-03T05:22:56.575Z",
+ "generated": "2026-12-03T05:51:08.135Z",
  "repo": "zentea-qlch",
  "appVer": "261203yt56",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "2bc5900",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-03T12:50:44+07:00",
+   "message": "Bao mat dot 2: bo mat khau Atlas va JWT ghi cung, xoa zip chua .env, them doi JWT tu xa [loai:Config] [tokens:40000] [ver:261203yt56]",
+   "loai": "Config",
+   "tokens": 40000,
+   "ver": "261203yt56",
+   "files": 11,
+   "additions": 58,
+   "deletions": 11
+  },
   {
    "hash": "76f4ef6",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 4,
    "additions": 61,
    "deletions": 28
-  },
-  {
-   "hash": "2042c21",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-08T14:31:46+07:00",
-   "message": "Hồ sơ NV - tab Vi Phạm: thêm bộ lọc theo tháng (dropdown gom các tháng có vi phạm, đếm theo tháng đang lọc); tháng không có ở NV đang xem tự về \"Tất cả\" [loai:Thêm tính năng] [tokens:2500] [ver:260806viofilter1]",
-   "loai": "Thêm tính năng",
-   "tokens": 2500,
-   "ver": "260806viofilter1",
-   "files": 3,
-   "additions": 23,
-   "deletions": 7
   }
  ]
 }
