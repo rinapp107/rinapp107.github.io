@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-03T05:51:08.135Z",
+ "generated": "2026-12-03T10:24:45.402Z",
  "repo": "zentea-qlch",
- "appVer": "261203yt56",
+ "appVer": "261203ln57",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "e657b70",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-03T17:24:22+07:00",
+   "message": "Doi ten hien thi tren web ZENTEA -> LNMT (tieu de, logo, trang chon, Quan ao, Van phong ao) [loai:Thêm tính năng] [tokens:30000] [ver:261203ln57]",
+   "loai": "Thêm tính năng",
+   "tokens": 30000,
+   "ver": "261203ln57",
+   "files": 6,
+   "additions": 15,
+   "deletions": 14
+  },
   {
    "hash": "2bc5900",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 12,
    "deletions": 7
-  },
-  {
-   "hash": "a66414d",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-08T17:16:58+07:00",
-   "message": "LLV mượn NV: QL gửi ca hỗ trợ về CH gốc duyệt bị 403 (requireEditPermission chặn ghi cross-branch) -> thêm endpoint /llv/borrow-approval cho QL gửi phiếu ho_tro_ck pending TỪ cửa hàng mình sang CH gốc (server validate + tự dựng record) [loai:Fix bug] [tokens:4000] [ver:260806borrowfix1]",
-   "loai": "Fix bug",
-   "tokens": 4000,
-   "ver": "260806borrowfix1",
-   "files": 4,
-   "additions": 61,
-   "deletions": 28
   }
  ]
 }
