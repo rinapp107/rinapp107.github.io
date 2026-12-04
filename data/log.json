@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-04T17:35:41.526Z",
+ "generated": "2026-12-04T17:43:56.527Z",
  "repo": "zentea-qlch",
- "appVer": "261205dl60",
+ "appVer": "261205dl61",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "b399d53",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T00:43:33+07:00",
+   "message": "Du lich: the Di chuyen tu nha (xe may/o to) - tu tinh gio toi, xang, do xang may lan, goi y can chuan bi [loai:Thêm tính năng] [tokens:60000] [ver:261205dl61]",
+   "loai": "Thêm tính năng",
+   "tokens": 60000,
+   "ver": "261205dl61",
+   "files": 6,
+   "additions": 270,
+   "deletions": 13
+  },
   {
    "hash": "012cc02",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 97,
    "deletions": 0
-  },
-  {
-   "hash": "cacd222",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-09T17:06:30+07:00",
-   "message": "Zalo Vị Trí \"báo nhân sự\" GĐ2a+GĐ2b + auto-reply chỉ cn16",
-   "loai": "Thêm tính năng",
-   "tokens": 9000,
-   "ver": "260808vitritab1",
-   "files": 4,
-   "additions": 322,
-   "deletions": 11
   }
  ]
 }
