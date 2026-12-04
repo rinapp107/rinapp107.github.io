@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-04T17:43:56.527Z",
+ "generated": "2026-12-04T17:46:21.576Z",
  "repo": "zentea-qlch",
- "appVer": "261205dl61",
+ "appVer": "261205dl62",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "ff0834a",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T00:46:01+07:00",
+   "message": "Du lich: sua loi mo chuyen ($$ bi doi khi chen code), loi ve khong con lam quen chuyen [loai:Fix bug] [tokens:8000] [ver:261205dl62]",
+   "loai": "Fix bug",
+   "tokens": 8000,
+   "ver": "261205dl62",
+   "files": 3,
+   "additions": 10,
+   "deletions": 9
+  },
   {
    "hash": "b399d53",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 6,
    "deletions": 5
-  },
-  {
-   "hash": "7b719e7",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-09T18:33:25+07:00",
-   "message": "Zalo Vị Trí GĐ2c: nhắc tự động thiếu báo nhân sự (chỉ cn16)",
-   "loai": "Thêm tính năng",
-   "tokens": 6000,
-   "ver": "260808vitritab1",
-   "files": 1,
-   "additions": 97,
-   "deletions": 0
   }
  ]
 }
