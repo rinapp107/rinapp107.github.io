@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-04T16:50:38.727Z",
+ "generated": "2026-12-04T17:28:10.203Z",
  "repo": "zentea-qlch",
- "appVer": "261204rin58",
+ "appVer": "261205dl59",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "f57798d",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T00:27:48+07:00",
+   "message": "Du lich dot 1: intro, danh sach chuyen, lich trinh theo gio, dia diem, ban do, lo trinh [loai:Thêm tính năng] [tokens:150000] [ver:261205dl59]",
+   "loai": "Thêm tính năng",
+   "tokens": 150000,
+   "ver": "261205dl59",
+   "files": 10,
+   "additions": 1166,
+   "deletions": 9
+  },
   {
    "hash": "42c81fe",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 45,
    "deletions": 1
-  },
-  {
-   "hash": "8938002",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-08T19:12:17+07:00",
-   "message": "Zalo vị trí: thêm Đào tạo (DT) vào nhóm vị trí tính tiền (KK/TNB/DB/DT) - Phân Ca chuẩn hoá DT->daotao qua pcSelfNormalizeVitri [loai:Thêm tính năng] [tokens:800] [ver:260808vitriparse2]",
-   "loai": "Thêm tính năng",
-   "tokens": 800,
-   "ver": "260808vitriparse2",
-   "files": 1,
-   "additions": 1,
-   "deletions": 0
   }
  ]
 }
