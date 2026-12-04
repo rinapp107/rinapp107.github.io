@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-03T11:08:26.788Z",
+ "generated": "2026-12-04T16:50:38.727Z",
  "repo": "zentea-qlch",
- "appVer": "261203ln57",
+ "appVer": "261204rin58",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "42c81fe",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-04T23:50:17+07:00",
+   "message": "Trang chon: logo Rin, don len dau trang, them o Phong xem chung + Du lich (sap ra mat) [loai:Thêm tính năng] [tokens:15000] [ver:261204rin58]",
+   "loai": "Thêm tính năng",
+   "tokens": 15000,
+   "ver": "261204rin58",
+   "files": 4,
+   "additions": 22,
+   "deletions": 7
+  },
   {
    "hash": "10a9a04",
    "agent": "Claude Code",
@@ -6489,19 +6502,6 @@
    "ver": "260808vitriparse2",
    "files": 1,
    "additions": 1,
-   "deletions": 0
-  },
-  {
-   "hash": "ec938a1",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-08T18:51:18+07:00",
-   "message": "Zalo vị trí (GĐ1): thêm parser tin \"báo nhân sự\" -> danh sách gán vị trí TÍNH TIỀN (KK/TNB/DB; bỏ Kiểm bill/Bảo vệ/Phụ N, mã \"(KK)\" đè section) + endpoint test /api/zalo/vitri-debug-parse (chưa wire vào luồng chạy) [loai:Thêm tính năng] [tokens:4000] [ver:260808vitriparse1]",
-   "loai": "Thêm tính năng",
-   "tokens": 4000,
-   "ver": "260808vitriparse1",
-   "files": 1,
-   "additions": 81,
    "deletions": 0
   }
  ]
