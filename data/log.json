@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-04T17:28:10.203Z",
+ "generated": "2026-12-04T17:35:41.526Z",
  "repo": "zentea-qlch",
- "appVer": "261205dl59",
+ "appVer": "261205dl60",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "012cc02",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T00:35:18+07:00",
+   "message": "Du lich: nen ban do OpenStreetMap (CARTO doi ma), tim dia diem uu tien quanh diem den, nui intro trai het be ngang [loai:Fix bug] [tokens:30000] [ver:261205dl60]",
+   "loai": "Fix bug",
+   "tokens": 30000,
+   "ver": "261205dl60",
+   "files": 5,
+   "additions": 24,
+   "deletions": 12
+  },
   {
    "hash": "f57798d",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 4,
    "additions": 322,
    "deletions": 11
-  },
-  {
-   "hash": "f72807d",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-08T19:48:04+07:00",
-   "message": "Zalo vị trí GĐ2a: nối parser vào /api/zalo/incoming (tin báo nhân sự -> nháp vị trí, không lẫn NK) + _zaloTryCreatePositionDraft khớp tên NV -> lưu nháp chờ duyệt (zalo-vitri-drafts, key ca+ngày, báo lại thì cập nhật); chưa ghi Phân Ca [loai:Thêm tính năng] [tokens:4000] [ver:260808vitridraft1]",
-   "loai": "Thêm tính năng",
-   "tokens": 4000,
-   "ver": "260808vitridraft1",
-   "files": 1,
-   "additions": 45,
-   "deletions": 1
   }
  ]
 }
