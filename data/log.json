@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T08:02:06.462Z",
+ "generated": "2026-12-05T08:19:24.374Z",
  "repo": "zentea-qlch",
- "appVer": "261205vm92",
+ "appVer": "261205kt93",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "93e1e88",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T15:19:04+07:00",
+   "message": "Du lich: khoa the thanh vien theo may (Day la toi) + doi ten chi chinh chu hoac nguoi tao, doi ten khap chia tien/xe/anh [loai:Thêm tính năng] [tokens:30000] [ver:261205kt93]",
+   "loai": "Thêm tính năng",
+   "tokens": 30000,
+   "ver": "261205kt93",
+   "files": 6,
+   "additions": 180,
+   "deletions": 33
+  },
   {
    "hash": "c60db77",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 4,
    "additions": 17,
    "deletions": 10
-  },
-  {
-   "hash": "cb7f416",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T15:37:19+07:00",
-   "message": "Vị Trí Zalo: nút \"Đang áp…\" (spinner) + đổi trạng thái NGAY, khỏi reload",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 36,
-   "deletions": 17
   }
  ]
 }
