@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T04:44:50.782Z",
+ "generated": "2026-12-05T04:55:51.999Z",
  "repo": "zentea-qlch",
- "appVer": "261205cv82",
+ "appVer": "261205bd83",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "5bdf1a2",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T11:55:29+07:00",
+   "message": "Du lich: ban do doan xe (nha tung nguoi, duong don tung xe, loc theo nhom/xe) + ban do tap trung Viet Nam, bay muot toi dia diem [loai:Thêm tính năng] [tokens:30000] [ver:261205bd83]",
+   "loai": "Thêm tính năng",
+   "tokens": 30000,
+   "ver": "261205bd83",
+   "files": 5,
+   "additions": 123,
+   "deletions": 9
+  },
   {
    "hash": "a691505",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 45,
    "deletions": 14
-  },
-  {
-   "hash": "6082cdd",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T09:30:07+07:00",
-   "message": "Zalo NK: bắt thêm cụm \"chấm công (vào) không được\" (báo lỗi mạng)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 34,
-   "deletions": 0
   }
  ]
 }
