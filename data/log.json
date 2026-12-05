@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T06:14:08.820Z",
+ "generated": "2026-12-05T06:28:27.822Z",
  "repo": "zentea-qlch",
- "appVer": "261205vn90",
+ "appVer": "261205gg91",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "407dccd",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T13:28:08+07:00",
+   "message": "Du lich: tang phien ban cho nen Google Maps [loai:Deploy] [tokens:500] [ver:261205gg91]",
+   "loai": "Deploy",
+   "tokens": 500,
+   "ver": "261205gg91",
+   "files": 3,
+   "additions": 5,
+   "deletions": 4
+  },
   {
    "hash": "c88a1db",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 11,
    "deletions": 9
-  },
-  {
-   "hash": "4524b9d",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T15:19:30+07:00",
-   "message": "Số Liệu POS: dựng lại giao diện đúng chuẩn (4 tab) + xử lý tồn âm",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 157,
-   "deletions": 99
   }
  ]
 }
