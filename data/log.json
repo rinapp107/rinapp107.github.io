@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T05:08:00.799Z",
+ "generated": "2026-12-05T05:31:27.549Z",
  "repo": "zentea-qlch",
- "appVer": "261205bb87",
+ "appVer": "261205gd88",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "beaf759",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T12:31:05+07:00",
+   "message": "Du lich: giao dien rong hon tren may tinh, dien thoai thanh the duoi day + bot khung long [loai:Thêm tính năng] [tokens:12000] [ver:261205gd88]",
+   "loai": "Thêm tính năng",
+   "tokens": 12000,
+   "ver": "261205gd88",
+   "files": 4,
+   "additions": 57,
+   "deletions": 12
+  },
   {
    "hash": "853abce",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 4,
    "additions": 26,
    "deletions": 4
-  },
-  {
-   "hash": "133e931",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T12:37:26+07:00",
-   "message": "Số Liệu POS: luật KM tải từ ZENTEA (sửa 1 chỗ, mọi máy tự nuốt) + hướng dẫn Web Store",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 10,
-   "additions": 184,
-   "deletions": 28
   }
  ]
 }
