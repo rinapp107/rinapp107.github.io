@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T02:40:52.250Z",
+ "generated": "2026-12-05T02:42:54.434Z",
  "repo": "zentea-qlch",
- "appVer": "261205dl69",
+ "appVer": "261205dl70",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "91d6959",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T09:42:32+07:00",
+   "message": "Du lich: the Di chuyen tu thu lai 1 lan khi chua tinh duoc duong (may chu dang khoi dong lai) [loai:Fix bug] [tokens:3000] [ver:261205dl70]",
+   "loai": "Fix bug",
+   "tokens": 3000,
+   "ver": "261205dl70",
+   "files": 3,
+   "additions": 7,
+   "deletions": 6
+  },
   {
    "hash": "78f7c15",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 2,
    "additions": 50,
    "deletions": 2
-  },
-  {
-   "hash": "227bbbb",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-16T22:09:36+07:00",
-   "message": "Zalo Vị Trí: tin nhắc CA NGÀY kèm MẪU gửi 1 tin đủ cả ca 7-18h",
-   "loai": "Cải tiến",
-   "tokens": 1500,
-   "ver": "260810vitrifix1",
-   "files": 1,
-   "additions": 1,
-   "deletions": 1
   }
  ]
 }
