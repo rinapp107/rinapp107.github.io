@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T03:29:13.175Z",
+ "generated": "2026-12-05T03:30:52.224Z",
  "repo": "zentea-qlch",
- "appVer": "261205xe75",
+ "appVer": "261205xe76",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "cbda9c2",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T10:30:32+07:00",
+   "message": "Du lich: sua trung ten danh sach doi xe voi bang mau xe [loai:Fix bug] [tokens:2000] [ver:261205xe76]",
+   "loai": "Fix bug",
+   "tokens": 2000,
+   "ver": "261205xe76",
+   "files": 4,
+   "additions": 8,
+   "deletions": 8
+  },
   {
    "hash": "30912b2",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 138,
    "deletions": 1
-  },
-  {
-   "hash": "d6bf56b",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-20T14:55:47+07:00",
-   "message": "LLV Vệ Sinh: không dồn nhiều việc vào 1 người trong cùng 1 ngày",
-   "loai": "Fix bug",
-   "tokens": 1500,
-   "ver": "260817vesinh7",
-   "files": 2,
-   "additions": 16,
-   "deletions": 8
   }
  ]
 }
