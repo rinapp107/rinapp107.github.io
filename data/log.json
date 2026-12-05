@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T13:38:01.893Z",
+ "generated": "2026-12-05T13:47:13.791Z",
  "repo": "zentea-qlch",
- "appVer": "261205msdh107",
+ "appVer": "261205msdh108",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "71812e8",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T20:46:51+07:00",
+   "message": "Du lich: Ma soi so vai mac dinh tu tinh lai khi them nguoi vao phong (den khi chu phong tu chinh) [loai:Fix bug] [tokens:3000] [ver:261205msdh108]",
+   "loai": "Fix bug",
+   "tokens": 3000,
+   "ver": "261205msdh108",
+   "files": 3,
+   "additions": 8,
+   "deletions": 8
+  },
   {
    "hash": "3aed512",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 27,
    "deletions": 9
-  },
-  {
-   "hash": "9052a5c",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T20:43:05+07:00",
-   "message": "Theo Doi Loi POS: chan ghep nham (AI phai trich dan dong, doi chieu 50% tu khoa) + gop action trung stt + lam sach chuoi",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 50,
-   "deletions": 6
   }
  ]
 }
