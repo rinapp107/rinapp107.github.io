@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T14:33:36.799Z",
+ "generated": "2026-12-05T14:42:02.362Z",
  "repo": "zentea-qlch",
- "appVer": "261205goi109",
+ "appVer": "261205goi110",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "f60df31",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T21:41:41+07:00",
+   "message": "Du lich: nut Roi goi chu trang tren nen do [loai:Fix bug] [tokens:1000] [ver:261205goi110]",
+   "loai": "Fix bug",
+   "tokens": 1000,
+   "ver": "261205goi110",
+   "files": 3,
+   "additions": 5,
+   "deletions": 5
+  },
   {
    "hash": "88c537f",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 13,
    "deletions": 3
-  },
-  {
-   "hash": "7fd22c6",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T20:51:21+07:00",
-   "message": "Theo Doi Loi POS: rut gon goi tin gui AI (Groq 413) + tu thu lai voi bang cat ngan hon",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 12,
-   "deletions": 5
   }
  ]
 }
