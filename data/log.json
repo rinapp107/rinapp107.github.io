@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T06:28:27.822Z",
+ "generated": "2026-12-05T08:02:06.462Z",
  "repo": "zentea-qlch",
- "appVer": "261205gg91",
+ "appVer": "261205vm92",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "c60db77",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T15:01:45+07:00",
+   "message": "Du lich: nen ban do Vietmap (uu tien khi co ma) > Google > OSM, ma cat tren may chu [loai:Thêm tính năng] [tokens:15000] [ver:261205vm92]",
+   "loai": "Thêm tính năng",
+   "tokens": 15000,
+   "ver": "261205vm92",
+   "files": 5,
+   "additions": 99,
+   "deletions": 48
+  },
   {
    "hash": "407dccd",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 36,
    "deletions": 17
-  },
-  {
-   "hash": "1dcf6ec",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T15:31:00+07:00",
-   "message": "Vị Trí Zalo: thẻ đã áp hiện rõ TẠI CHỖ (không nhảy xuống cuối)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 11,
-   "deletions": 9
   }
  ]
 }
