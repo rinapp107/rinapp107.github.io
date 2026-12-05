@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T10:07:21.491Z",
+ "generated": "2026-12-05T13:38:01.893Z",
  "repo": "zentea-qlch",
- "appVer": "261205canh106",
+ "appVer": "261205msdh107",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "3aed512",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T20:37:40+07:00",
+   "message": "Du lich: Ma soi cai dat so luong tung vai (nut -/+ kem chuc nang) + dong ho ban bac / bo phieu / dem tu chot [loai:Thêm tính năng] [tokens:40000] [ver:261205msdh107]",
+   "loai": "Thêm tính năng",
+   "tokens": 40000,
+   "ver": "261205msdh107",
+   "files": 6,
+   "additions": 155,
+   "deletions": 39
+  },
   {
    "hash": "c70ef22",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 50,
    "deletions": 6
-  },
-  {
-   "hash": "e89f498",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T20:40:21+07:00",
-   "message": "Theo Doi Loi POS: AI doc tin group Tominh POS -> ghi thang vao Google Sheet (tung o, giu dinh dang)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 279,
-   "deletions": 0
   }
  ]
 }
