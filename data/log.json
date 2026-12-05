@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T08:58:07.145Z",
+ "generated": "2026-12-05T09:04:07.682Z",
  "repo": "zentea-qlch",
- "appVer": "261205nb97",
+ "appVer": "261205ct98",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "38785d3",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T16:03:48+07:00",
+   "message": "Du lich: mo link moi chon the chua ai chon lam tai khoan hoac Tao moi, nguoi tao cho moi nguoi chon lai [loai:Thêm tính năng] [tokens:15000] [ver:261205ct98]",
+   "loai": "Thêm tính năng",
+   "tokens": 15000,
+   "ver": "261205ct98",
+   "files": 6,
+   "additions": 49,
+   "deletions": 6
+  },
   {
    "hash": "317ff3a",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 4,
    "additions": 27,
    "deletions": 9
-  },
-  {
-   "hash": "eaf6fde",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-27T17:22:42+07:00",
-   "message": "Vi Tri Zalo: doc ca goc tu Lich Lam Viec, bo bao sai \"khong co ca ngay nay\"",
-   "loai": "Fix",
-   "tokens": null,
-   "ver": "260827vitrillv1",
-   "files": 4,
-   "additions": 107,
-   "deletions": 25
   }
  ]
 }
