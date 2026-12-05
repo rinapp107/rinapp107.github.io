@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T02:27:27.787Z",
+ "generated": "2026-12-05T02:30:19.893Z",
  "repo": "zentea-qlch",
- "appVer": "261205dl67",
+ "appVer": "261205dl68",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "f76dfb1",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T09:30:00+07:00",
+   "message": "Du lich album: doc anh qua /api/dl/f (Cloudflare khong giu ban sao anh da xoa), khung xem anh vua man hinh [loai:Fix bug] [tokens:15000] [ver:261205dl68]",
+   "loai": "Fix bug",
+   "tokens": 15000,
+   "ver": "261205dl68",
+   "files": 6,
+   "additions": 18,
+   "deletions": 9
+  },
   {
    "hash": "7e0dc25",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 41,
    "deletions": 12
-  },
-  {
-   "hash": "8fb4278",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-16T08:08:15+07:00",
-   "message": "Bump cache-buster ?v= cho css/style.css (Cloudflare dang cache ban cu)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 2,
-   "deletions": 2
   }
  ]
 }
