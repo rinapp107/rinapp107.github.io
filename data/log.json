@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T04:39:32.356Z",
+ "generated": "2026-12-05T04:41:31.739Z",
  "repo": "zentea-qlch",
- "appVer": "261205gx80",
+ "appVer": "261205gx81",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "d1dee84",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T11:41:11+07:00",
+   "message": "Du lich: nhom 1 xe khong keo the xe het hang [loai:Fix bug] [tokens:1000] [ver:261205gx81]",
+   "loai": "Fix bug",
+   "tokens": 1000,
+   "ver": "261205gx81",
+   "files": 3,
+   "additions": 5,
+   "deletions": 4
+  },
   {
    "hash": "3a7169a",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 11,
    "deletions": 10
-  },
-  {
-   "hash": "45b6f60",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-22T18:59:32+07:00",
-   "message": "Zalo Vị Trí: tin nhắc bỏ \"Em cảm ơn ạ\"/🙏 + @tag đại diện đầu tin",
-   "loai": "Cải tiến",
-   "tokens": 2000,
-   "ver": "260817vesinh7",
-   "files": 1,
-   "additions": 9,
-   "deletions": 7
   }
  ]
 }
