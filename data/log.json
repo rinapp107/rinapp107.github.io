@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T09:25:30.985Z",
+ "generated": "2026-12-05T09:38:18.031Z",
  "repo": "zentea-qlch",
- "appVer": "261205vui101",
+ "appVer": "261205gd102",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "5b2b753",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T16:37:58+07:00",
+   "message": "Du lich: minigame Ai la gian diep (moi nguoi 1 dien thoai, tu gan giong, tuy chon Trang, bo phieu loai) [loai:Thêm tính năng] [tokens:40000] [ver:261205gd102]",
+   "loai": "Thêm tính năng",
+   "tokens": 40000,
+   "ver": "261205gd102",
+   "files": 6,
+   "additions": 455,
+   "deletions": 7
+  },
   {
    "hash": "15c7427",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 74,
    "deletions": 0
-  },
-  {
-   "hash": "a7d9872",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-28T11:38:21+07:00",
-   "message": "Zalo: job zalo-pos-history ban chan doan (doc cfg du-lieu/zalo-hist-cfg.json, in svcmap + apis)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 35,
-   "deletions": 26
   }
  ]
 }
