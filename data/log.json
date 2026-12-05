@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T08:52:36.479Z",
+ "generated": "2026-12-05T08:58:07.145Z",
  "repo": "zentea-qlch",
- "appVer": "261205cr96",
+ "appVer": "261205nb97",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "317ff3a",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T15:57:45+07:00",
+   "message": "Du lich: nguoi tao chon the thanh vien noi bat o giua tab Nhom, vien sang [loai:Thêm tính năng] [tokens:12000] [ver:261205nb97]",
+   "loai": "Thêm tính năng",
+   "tokens": 12000,
+   "ver": "261205nb97",
+   "files": 6,
+   "additions": 57,
+   "deletions": 8
+  },
   {
    "hash": "e65077c",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 4,
    "additions": 107,
    "deletions": 25
-  },
-  {
-   "hash": "22ab5af",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-27T11:47:44+07:00",
-   "message": "POS: canh bao khi may POS ngung day so lieu (web + extension)",
-   "loai": "Fix",
-   "tokens": null,
-   "ver": "260827poscanhbao1",
-   "files": 5,
-   "additions": 96,
-   "deletions": 9
   }
  ]
 }
