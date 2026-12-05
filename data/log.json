@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T08:34:51.264Z",
+ "generated": "2026-12-05T08:39:25.023Z",
  "repo": "zentea-qlch",
  "appVer": "261205xn95",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "cb35c5e",
+   "agent": "Người",
+   "author": "ZenTea Admin",
+   "date": "2026-12-05T15:39:04+07:00",
+   "message": "May chu: trang HTML khong con bi giu ban cu 7 ngay (no-cache) [loai:Fix bug] [tokens:2000] [ver:261205xn95]",
+   "loai": "Fix bug",
+   "tokens": 2000,
+   "ver": "261205xn95",
+   "files": 1,
+   "additions": 5,
+   "deletions": 1
+  },
   {
    "hash": "39900cb",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 8,
    "additions": 763,
    "deletions": 47
-  },
-  {
-   "hash": "fe88fa1",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T16:53:18+07:00",
-   "message": "Vị Trí Zalo: khóa nút \"Áp vào Phân Ca\" khi không có ca để áp + gỡ log debug",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 7,
-   "deletions": 5
   }
  ]
 }
