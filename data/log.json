@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T04:27:04.661Z",
+ "generated": "2026-12-05T04:27:38.812Z",
  "repo": "zentea-qlch",
  "appVer": "261205ten79",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "a2b8ca7",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T11:27:17+07:00",
+   "message": "[WIP] Ghi WEB_CONTEXT ten trang chia se link [loai:WIP]",
+   "loai": "WIP",
+   "tokens": null,
+   "ver": null,
+   "files": 1,
+   "additions": 1,
+   "deletions": 0
+  },
   {
    "hash": "d7c5369",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 60,
    "deletions": 28
-  },
-  {
-   "hash": "59797cc",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-22T08:22:49+07:00",
-   "message": "Zalo Worklog: @-mention đại diện NTMK vào tin nhắc + job/preview hỗ trợ",
-   "loai": "Cải tiến",
-   "tokens": 3000,
-   "ver": "260817vesinh7",
-   "files": 1,
-   "additions": 43,
-   "deletions": 9
   }
  ]
 }
