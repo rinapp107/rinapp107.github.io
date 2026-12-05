@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T15:26:35.472Z",
+ "generated": "2026-12-05T15:32:42.044Z",
  "repo": "zentea-qlch",
  "appVer": "261205goi110",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "394b399",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T22:32:21+07:00",
+   "message": "Tai lieu: tram chuyen tieng coturn da cai va kiem tra [loai:Config] [tokens:3000] [ver:261205goi110] [WIP]",
+   "loai": "Config",
+   "tokens": 3000,
+   "ver": "261205goi110",
+   "files": 1,
+   "additions": 1,
+   "deletions": 0
+  },
   {
    "hash": "557f139",
    "agent": "Người",
@@ -6489,19 +6502,6 @@
    "ver": null,
    "files": 1,
    "additions": 3,
-   "deletions": 1
-  },
-  {
-   "hash": "dc537b0",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T20:56:10+07:00",
-   "message": "Theo Doi Loi POS: in ro thong bao loi cua Groq de chan doan",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 1,
    "deletions": 1
   }
  ]
