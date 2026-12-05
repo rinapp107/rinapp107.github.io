@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T08:29:17.537Z",
+ "generated": "2026-12-05T08:34:51.264Z",
  "repo": "zentea-qlch",
- "appVer": "261205pin94",
+ "appVer": "261205xn95",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "39900cb",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T15:34:31+07:00",
+   "message": "Du lich: nguoi tao xoa thanh vien (xoa luon gop quy, khoan chi, xe lien quan, hoi lai truoc khi xoa) [loai:Thêm tính năng] [tokens:15000] [ver:261205xn95]",
+   "loai": "Thêm tính năng",
+   "tokens": 15000,
+   "ver": "261205xn95",
+   "files": 6,
+   "additions": 73,
+   "deletions": 5
+  },
   {
    "hash": "44e2ad2",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 7,
    "deletions": 5
-  },
-  {
-   "hash": "d437fc6",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T16:06:23+07:00",
-   "message": "Fix Vị Trí Zalo treo \"Đang tải\": _curB lọt scope sau refactor draftsArg",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 4,
-   "deletions": 4
   }
  ]
 }
