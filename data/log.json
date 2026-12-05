@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T09:38:18.031Z",
+ "generated": "2026-12-05T09:41:12.540Z",
  "repo": "zentea-qlch",
- "appVer": "261205gd102",
+ "appVer": "261205gd103",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "479a10b",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T16:40:54+07:00",
+   "message": "Du lich: gian diep - chu trang tren the tu bi mat, nut Bau chua chon mau nhat [loai:Fix bug] [tokens:2000] [ver:261205gd103]",
+   "loai": "Fix bug",
+   "tokens": 2000,
+   "ver": "261205gd103",
+   "files": 4,
+   "additions": 6,
+   "deletions": 5
+  },
   {
    "hash": "5b2b753",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 3,
    "deletions": 3
-  },
-  {
-   "hash": "6461f65",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-28T14:23:51+07:00",
-   "message": "Zalo POS: noi group Tominh POS (kind:pos chi luu inbox) + giu anh/msgType khi nhan tin",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 74,
-   "deletions": 0
   }
  ]
 }
