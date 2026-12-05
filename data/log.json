@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T09:58:11.654Z",
+ "generated": "2026-12-05T10:07:21.491Z",
  "repo": "zentea-qlch",
- "appVer": "261205ms105",
+ "appVer": "261205canh106",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "c70ef22",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T17:07:02+07:00",
+   "message": "Du lich: Ma soi canh lang dong (dem/ngay, trang, soi tru, bia mo) + chat 3 kenh Dan lang / Bay Soi / Hon ma [loai:Thêm tính năng] [tokens:45000] [ver:261205canh106]",
+   "loai": "Thêm tính năng",
+   "tokens": 45000,
+   "ver": "261205canh106",
+   "files": 6,
+   "additions": 201,
+   "deletions": 34
+  },
   {
    "hash": "1338af8",
    "agent": "Claude Code",
@@ -6489,19 +6502,6 @@
    "ver": null,
    "files": 1,
    "additions": 279,
-   "deletions": 0
-  },
-  {
-   "hash": "202aab1",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T20:31:56+07:00",
-   "message": "Theo Doi Loi POS: endpoint doc cau truc Google Sheet (chuan bi ghi thang vao sheet)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 28,
    "deletions": 0
   }
  ]
