@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T05:57:25.633Z",
+ "generated": "2026-12-05T06:14:08.820Z",
  "repo": "zentea-qlch",
  "appVer": "261205vn90",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "c88a1db",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T13:13:46+07:00",
+   "message": "Du lich: nen ban do Google Maps (ma cat tren may chu) + nut chuyen Google/OSM, tu ve OSM khi loi [loai:Thêm tính năng] [tokens:20000] [ver:261205gg91]",
+   "loai": "Thêm tính năng",
+   "tokens": 20000,
+   "ver": "261205gg91",
+   "files": 3,
+   "additions": 82,
+   "deletions": 1
+  },
   {
    "hash": "b3cca92",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 157,
    "deletions": 99
-  },
-  {
-   "hash": "224939a",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T14:52:13+07:00",
-   "message": "@ Thêm route /privacy-pos: trang Chính sách quyền riêng tư cho extension POS (Web Store bắt buộc)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 23,
-   "deletions": 0
   }
  ]
 }
