@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T02:30:19.893Z",
+ "generated": "2026-12-05T02:40:52.250Z",
  "repo": "zentea-qlch",
- "appVer": "261205dl68",
+ "appVer": "261205dl69",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "78f7c15",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T09:40:34+07:00",
+   "message": "Du lich: chon duong di tu nha toi diem den - ban do nho, 2-3 duong (xe may tranh cao toc), tom tat duong chinh, chi duong tung chang [loai:Thêm tính năng] [tokens:45000] [ver:261205dl69]",
+   "loai": "Thêm tính năng",
+   "tokens": 45000,
+   "ver": "261205dl69",
+   "files": 6,
+   "additions": 235,
+   "deletions": 14
+  },
   {
    "hash": "f76dfb1",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 1,
    "deletions": 1
-  },
-  {
-   "hash": "a89b4ac",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-16T08:13:18+07:00",
-   "message": "Zalo Vị Trí: Áp vào Phân Ca theo ĐOẠN GIỜ (không kéo cả ca)",
-   "loai": "Thêm tính năng",
-   "tokens": 4000,
-   "ver": "260810vitrifix1",
-   "files": 1,
-   "additions": 41,
-   "deletions": 12
   }
  ]
 }
