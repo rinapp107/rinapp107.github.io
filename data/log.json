@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-04T18:14:51.319Z",
+ "generated": "2026-12-05T02:27:27.787Z",
  "repo": "zentea-qlch",
- "appVer": "261205dl66",
+ "appVer": "261205dl67",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "7e0dc25",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T09:27:05+07:00",
+   "message": "Du lich dot 3: album anh - nen anh tai trinh duyet, video ngan, xep theo ngay + dia diem, khung xem + trinh chieu, chi nguoi tai/nguoi tao xoa [loai:Thêm tính năng] [tokens:80000] [ver:261205dl67]",
+   "loai": "Thêm tính năng",
+   "tokens": 80000,
+   "ver": "261205dl67",
+   "files": 6,
+   "additions": 556,
+   "deletions": 16
+  },
   {
    "hash": "ca3510d",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 2,
    "deletions": 2
-  },
-  {
-   "hash": "de8d64f",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-16T01:14:27+07:00",
-   "message": "Sidebar: hieu ung gach chan chay trai->phai khi hover muc menu",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 9,
-   "deletions": 4
   }
  ]
 }
