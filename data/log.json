@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T05:04:51.870Z",
+ "generated": "2026-12-05T05:07:06.383Z",
  "repo": "zentea-qlch",
- "appVer": "261205bb85",
+ "appVer": "261205bb86",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "1ec2dcd",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T12:06:46+07:00",
+   "message": "Du lich: thanh keo vi tri anh bia gon lai [loai:Fix bug] [tokens:1000] [ver:261205bb86]",
+   "loai": "Fix bug",
+   "tokens": 1000,
+   "ver": "261205bb86",
+   "files": 3,
+   "additions": 5,
+   "deletions": 5
+  },
   {
    "hash": "3e0e8f0",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 24,
    "additions": 3431,
    "deletions": 2
-  },
-  {
-   "hash": "a52e35c",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T11:21:43+07:00",
-   "message": "Zalo AI: khôi phục bằng Gemini free — endpoint set-gemini-key + bỏ model 2.0 đã gỡ",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 26,
-   "deletions": 3
   }
  ]
 }
