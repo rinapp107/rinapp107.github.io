@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T03:12:47.183Z",
+ "generated": "2026-12-05T03:15:03.987Z",
  "repo": "zentea-qlch",
- "appVer": "261205cv73",
+ "appVer": "261205cv74",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "9d670a4",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T10:14:44+07:00",
+   "message": "Du lich: tu tai lai ban moi mo lai dung the dang xem [loai:Fix bug] [tokens:3000] [ver:261205cv74]",
+   "loai": "Fix bug",
+   "tokens": 3000,
+   "ver": "261205cv74",
+   "files": 3,
+   "additions": 5,
+   "deletions": 5
+  },
   {
    "hash": "b51d7ce",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 2,
    "additions": 38,
    "deletions": 7
-  },
-  {
-   "hash": "44f318a",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-20T13:18:58+07:00",
-   "message": "LLV Vệ Sinh: chia việc theo ca THỰC TẾ của ngày (NV ca ngày có ca tối vẫn được chia)",
-   "loai": "Fix bug",
-   "tokens": 1500,
-   "ver": "260817vesinh5",
-   "files": 2,
-   "additions": 22,
-   "deletions": 17
   }
  ]
 }
