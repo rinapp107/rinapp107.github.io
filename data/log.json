@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T05:31:27.549Z",
+ "generated": "2026-12-05T05:32:42.678Z",
  "repo": "zentea-qlch",
- "appVer": "261205gd88",
+ "appVer": "261205gd89",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "d1335a4",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T12:32:21+07:00",
+   "message": "Du lich: thanh the duoi day dien thoai bi ket theo khung (hieu ung de lai transform) [loai:Fix bug] [tokens:1500] [ver:261205gd89]",
+   "loai": "Fix bug",
+   "tokens": 1500,
+   "ver": "261205gd89",
+   "files": 3,
+   "additions": 5,
+   "deletions": 5
+  },
   {
    "hash": "beaf759",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 2,
    "additions": 5,
    "deletions": 5
-  },
-  {
-   "hash": "5313c78",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T12:56:26+07:00",
-   "message": "@ POS auto-sync: tab /hoa-don tự đẩy báo cáo món + kiểm kho lên ZENTEA (không cần mở modal)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 4,
-   "additions": 26,
-   "deletions": 4
   }
  ]
 }
