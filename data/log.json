@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T03:38:31.044Z",
+ "generated": "2026-12-05T04:19:59.994Z",
  "repo": "zentea-qlch",
- "appVer": "261205xe77",
+ "appVer": "261205nx78",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "5570e38",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T11:19:37+07:00",
+   "message": "Du lich: diem tap trung chi la cho hen; them Nhom xe (1 diem tap trung nhieu nhom, moi nhom nhieu xe, truong nhom, cach di theo nhom); xang tinh tung xe [loai:Thêm tính năng] [tokens:60000] [ver:261205nx78]",
+   "loai": "Thêm tính năng",
+   "tokens": 60000,
+   "ver": "261205nx78",
+   "files": 6,
+   "additions": 178,
+   "deletions": 59
+  },
   {
    "hash": "2849c8d",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 85,
    "deletions": 0
-  },
-  {
-   "hash": "b40d954",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-21T13:25:11+07:00",
-   "message": "Zalo Worklog: kết nối group báo cáo NTMK vào listener + log worklog (GĐ1 xong)",
-   "loai": "Thêm tính năng",
-   "tokens": 2000,
-   "ver": "260817vesinh7",
-   "files": 1,
-   "additions": 1,
-   "deletions": 1
   }
  ]
 }
