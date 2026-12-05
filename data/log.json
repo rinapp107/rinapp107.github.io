@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T09:41:12.540Z",
+ "generated": "2026-12-05T09:55:29.336Z",
  "repo": "zentea-qlch",
- "appVer": "261205gd103",
+ "appVer": "261205ms104",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "cae40a6",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T16:55:08+07:00",
+   "message": "Du lich: minigame Ma soi (web lam quan tro, 8 vai) + o chat phong Gian diep / Ma soi (Soi chat rieng ban dem) [loai:Thêm tính năng] [tokens:70000] [ver:261205ms104]",
+   "loai": "Thêm tính năng",
+   "tokens": 70000,
+   "ver": "261205ms104",
+   "files": 6,
+   "additions": 710,
+   "deletions": 12
+  },
   {
    "hash": "479a10b",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 27,
    "deletions": 0
-  },
-  {
-   "hash": "c8e594f",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-28T14:28:02+07:00",
-   "message": "Fix escape \\n trong job zalo-pos-connect (file .mjs sinh ra bi xuong dong sai)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 3,
-   "deletions": 3
   }
  ]
 }
