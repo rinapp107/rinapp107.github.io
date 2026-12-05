@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T13:47:13.791Z",
+ "generated": "2026-12-05T14:33:36.799Z",
  "repo": "zentea-qlch",
- "appVer": "261205msdh108",
+ "appVer": "261205goi109",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "88c537f",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T21:33:12+07:00",
+   "message": "Du lich: Ma soi goi noi chuyen bang giong (WebRTC, dem tat mic ca lang, Soi noi rieng, hon ma nghe) [loai:Thêm tính năng] [tokens:60000] [ver:261205goi109]",
+   "loai": "Thêm tính năng",
+   "tokens": 60000,
+   "ver": "261205goi109",
+   "files": 6,
+   "additions": 241,
+   "deletions": 6
+  },
   {
    "hash": "71812e8",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 12,
    "deletions": 5
-  },
-  {
-   "hash": "8a02e7d",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T20:48:24+07:00",
-   "message": "Theo Doi Loi POS: cot Dien Bien ghi NGUYEN VAN tin nhan (Gemini lam rot phu am khi viet lai tieng Viet)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 27,
-   "deletions": 9
   }
  ]
 }
