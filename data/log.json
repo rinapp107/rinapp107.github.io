@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T05:48:36.939Z",
+ "generated": "2026-12-05T05:57:25.633Z",
  "repo": "zentea-qlch",
  "appVer": "261205vn90",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "b3cca92",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T12:57:05+07:00",
+   "message": "May chu: /api/deploy ghi tep tam roi doi ten [loai:Fix bug] [tokens:1500] [ver:261205vn90]",
+   "loai": "Fix bug",
+   "tokens": 1500,
+   "ver": "261205vn90",
+   "files": 1,
+   "additions": 5,
+   "deletions": 1
+  },
   {
    "hash": "d9c3ce5",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 23,
    "deletions": 0
-  },
-  {
-   "hash": "030415f",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T14:34:07+07:00",
-   "message": "Extension v2.36: thêm icon + tài liệu niêm yết Chrome Web Store",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 6,
-   "additions": 67,
-   "deletions": 4
   }
  ]
 }
