@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T05:32:42.678Z",
+ "generated": "2026-12-05T05:48:36.939Z",
  "repo": "zentea-qlch",
- "appVer": "261205gd89",
+ "appVer": "261205vn90",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "d9c3ce5",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T12:48:15+07:00",
+   "message": "Du lich: nhan Quan dao Hoang Sa, Truong Sa (Viet Nam) + Bien Dong tren ban do, gom nen ban do ve 1 ham [loai:Thêm tính năng] [tokens:5000] [ver:261205vn90]",
+   "loai": "Thêm tính năng",
+   "tokens": 5000,
+   "ver": "261205vn90",
+   "files": 5,
+   "additions": 32,
+   "deletions": 6
+  },
   {
    "hash": "d1335a4",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 6,
    "additions": 67,
    "deletions": 4
-  },
-  {
-   "hash": "cc80c11",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T14:16:50+07:00",
-   "message": "@ Fix Số Liệu POS \"Đang phát triển\": bump ?v= app.js + sidebar-core.js",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 2,
-   "additions": 5,
-   "deletions": 5
   }
  ]
 }
