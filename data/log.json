@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T04:41:31.739Z",
+ "generated": "2026-12-05T04:44:50.782Z",
  "repo": "zentea-qlch",
- "appVer": "261205gx81",
+ "appVer": "261205cv82",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "a691505",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T11:44:32+07:00",
+   "message": "Tu cap nhat: cho 30s cho may chu khoi dong lai; tai module loi tu thu lai 4 lan, hong han hien nut Tai lai thay vi trang trang [loai:Fix bug] [tokens:6000] [ver:261205cv82]",
+   "loai": "Fix bug",
+   "tokens": 6000,
+   "ver": "261205cv82",
+   "files": 4,
+   "additions": 27,
+   "deletions": 11
+  },
   {
    "hash": "d1dee84",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 34,
    "deletions": 0
-  },
-  {
-   "hash": "2efda02",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-22T22:31:53+07:00",
-   "message": "Zalo Vị Trí: đánh dấu rõ \"đã áp Phân Ca\" trên draft/dòng đã áp",
-   "loai": "Cải tiến",
-   "tokens": 1500,
-   "ver": "260822vitriapplied1",
-   "files": 3,
-   "additions": 11,
-   "deletions": 10
   }
  ]
 }
