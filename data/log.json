@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T04:19:59.994Z",
+ "generated": "2026-12-05T04:27:04.661Z",
  "repo": "zentea-qlch",
- "appVer": "261205nx78",
+ "appVer": "261205ten79",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "d7c5369",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T11:26:40+07:00",
+   "message": "Doi ten trang khi chia se link: LNMT - Tien ich va Giai tri (them og:title) [loai:Config] [tokens:2000] [ver:261205ten79]",
+   "loai": "Config",
+   "tokens": 2000,
+   "ver": "261205ten79",
+   "files": 2,
+   "additions": 9,
+   "deletions": 3
+  },
   {
    "hash": "5570e38",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 43,
    "deletions": 9
-  },
-  {
-   "hash": "1b059c6",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-21T13:56:29+07:00",
-   "message": "Zalo Worklog GĐ4: nhắc tự động giọng anh khi chưa báo vệ sinh (trọn bộ)",
-   "loai": "Thêm tính năng",
-   "tokens": 5000,
-   "ver": "260817vesinh7",
-   "files": 1,
-   "additions": 85,
-   "deletions": 0
   }
  ]
 }
