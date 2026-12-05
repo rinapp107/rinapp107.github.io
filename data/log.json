@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T05:07:06.383Z",
+ "generated": "2026-12-05T05:08:00.799Z",
  "repo": "zentea-qlch",
- "appVer": "261205bb86",
+ "appVer": "261205bb87",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "853abce",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T12:07:38+07:00",
+   "message": "Du lich: hop anh bia khong tu tro vao thanh keo [loai:Fix bug] [tokens:500] [ver:261205bb87]",
+   "loai": "Fix bug",
+   "tokens": 500,
+   "ver": "261205bb87",
+   "files": 3,
+   "additions": 5,
+   "deletions": 4
+  },
   {
    "hash": "1ec2dcd",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 10,
    "additions": 184,
    "deletions": 28
-  },
-  {
-   "hash": "a3fa2b8",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T12:09:20+07:00",
-   "message": "Số Liệu POS: tool eOrder (extension) đẩy báo cáo món/kiểm kho/realtime lên ZENTEA (cn16)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 24,
-   "additions": 3431,
-   "deletions": 2
   }
  ]
 }
