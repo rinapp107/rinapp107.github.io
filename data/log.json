@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T03:30:52.224Z",
+ "generated": "2026-12-05T03:38:31.044Z",
  "repo": "zentea-qlch",
- "appVer": "261205xe76",
+ "appVer": "261205xe77",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "2849c8d",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T10:38:08+07:00",
+   "message": "Du lich: ten doi xe da chon hien ngay trong o chon xe (nut bo chon, mui ten mo danh sach) [loai:Fix bug] [tokens:6000] [ver:261205xe77]",
+   "loai": "Fix bug",
+   "tokens": 6000,
+   "ver": "261205xe77",
+   "files": 4,
+   "additions": 39,
+   "deletions": 23
+  },
   {
    "hash": "cbda9c2",
    "agent": "Claude Code",
@@ -6489,19 +6502,6 @@
    "ver": "260817vesinh7",
    "files": 1,
    "additions": 1,
-   "deletions": 1
-  },
-  {
-   "hash": "198e91a",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-21T07:58:49+07:00",
-   "message": "Zalo Worklog: AI đọc tin \"hoàn thành vệ sinh\" -> tự tích Lịch Vệ Sinh (GĐ2+GĐ3)",
-   "loai": "Thêm tính năng",
-   "tokens": 8000,
-   "ver": "260817vesinh7",
-   "files": 1,
-   "additions": 138,
    "deletions": 1
   }
  ]
