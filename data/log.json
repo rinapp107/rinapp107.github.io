@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T09:22:03.252Z",
+ "generated": "2026-12-05T09:25:30.985Z",
  "repo": "zentea-qlch",
- "appVer": "261205vui100",
+ "appVer": "261205vui101",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "15c7427",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T16:25:08+07:00",
+   "message": "Du lich: huy hieu Dai gia chi tinh khi co gop tien, hien chu QUAY tren vong quay [loai:Fix bug] [tokens:3000] [ver:261205vui101]",
+   "loai": "Fix bug",
+   "tokens": 3000,
+   "ver": "261205vui101",
+   "files": 4,
+   "additions": 6,
+   "deletions": 5
+  },
   {
    "hash": "4817b1b",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 35,
    "deletions": 26
-  },
-  {
-   "hash": "9f0b3c6",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-28T11:31:30+07:00",
-   "message": "Zalo: them console job zalo-pos-history (doc lich su group Tominh POS, chi in ra)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 44,
-   "deletions": 0
   }
  ]
 }
