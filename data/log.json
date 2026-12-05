@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T04:55:51.999Z",
+ "generated": "2026-12-05T04:57:50.238Z",
  "repo": "zentea-qlch",
- "appVer": "261205bd83",
+ "appVer": "261205bd84",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "97a70da",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T11:57:30+07:00",
+   "message": "Du lich: ban do chua cho khung chu thich khi bay toi diem [loai:Fix bug] [tokens:2000] [ver:261205bd84]",
+   "loai": "Fix bug",
+   "tokens": 2000,
+   "ver": "261205bd84",
+   "files": 3,
+   "additions": 11,
+   "deletions": 11
+  },
   {
    "hash": "5bdf1a2",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 17,
    "deletions": 0
-  },
-  {
-   "hash": "58d07ac",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T10:38:28+07:00",
-   "message": "Zalo NK/Vị Trí: thả tim ❤️ khi nhận đúng + nhắc @tag khi thiếu dữ liệu (cn16+cn17)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 45,
-   "deletions": 14
   }
  ]
 }
