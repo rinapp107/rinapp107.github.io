@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T09:55:29.336Z",
+ "generated": "2026-12-05T09:58:11.654Z",
  "repo": "zentea-qlch",
- "appVer": "261205ms104",
+ "appVer": "261205ms105",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "1338af8",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T16:57:51+07:00",
+   "message": "Du lich: chu tin nhan thuong khong bi trang trong o chat ban dem [loai:Fix bug] [tokens:1500] [ver:261205ms105]",
+   "loai": "Fix bug",
+   "tokens": 1500,
+   "ver": "261205ms105",
+   "files": 3,
+   "additions": 5,
+   "deletions": 5
+  },
   {
    "hash": "cae40a6",
    "agent": "Claude Code",
@@ -6489,19 +6502,6 @@
    "ver": null,
    "files": 1,
    "additions": 28,
-   "deletions": 0
-  },
-  {
-   "hash": "9c9bc7c",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T10:42:16+07:00",
-   "message": "Zalo AI chat ca nhan: them console job bat/tat/xem trang thai (cong tac /root/ai-chat-OFF)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 27,
    "deletions": 0
   }
  ]
