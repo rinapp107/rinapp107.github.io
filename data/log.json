@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T04:27:38.812Z",
+ "generated": "2026-12-05T04:39:32.356Z",
  "repo": "zentea-qlch",
- "appVer": "261205ten79",
+ "appVer": "261205gx80",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "3a7169a",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T11:39:09+07:00",
+   "message": "Du lich: the xe gon lai (ten rong, hang chip, dai tien xang rieng, xe gian deu hang) [loai:Fix bug] [tokens:8000] [ver:261205gx80]",
+   "loai": "Fix bug",
+   "tokens": 8000,
+   "ver": "261205gx80",
+   "files": 4,
+   "additions": 32,
+   "deletions": 9
+  },
   {
    "hash": "a2b8ca7",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 9,
    "deletions": 7
-  },
-  {
-   "hash": "888b2d7",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-22T16:27:55+07:00",
-   "message": "Zalo Worklog: thêm nhắc ĐẦU CA (7:30/18:30) + bỏ icon 🙏",
-   "loai": "Cải tiến",
-   "tokens": 3500,
-   "ver": "260817vesinh7",
-   "files": 1,
-   "additions": 60,
-   "deletions": 28
   }
  ]
 }
