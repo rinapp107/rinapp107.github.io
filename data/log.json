@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T08:19:24.374Z",
+ "generated": "2026-12-05T08:29:17.537Z",
  "repo": "zentea-qlch",
- "appVer": "261205kt93",
+ "appVer": "261205pin94",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "44e2ad2",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T15:28:57+07:00",
+   "message": "Du lich: ma PIN the thanh vien (khong bat buoc) de doi may lay lai the, gioi han nhap sai [loai:Thêm tính năng] [tokens:20000] [ver:261205pin94]",
+   "loai": "Thêm tính năng",
+   "tokens": 20000,
+   "ver": "261205pin94",
+   "files": 6,
+   "additions": 89,
+   "deletions": 16
+  },
   {
    "hash": "93e1e88",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 4,
    "deletions": 4
-  },
-  {
-   "hash": "252bbd9",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-23T15:44:13+07:00",
-   "message": "Vị Trí Zalo: đo thời gian GET server-side + bọc try/catch render (chống treo \"Đang tải\")",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 4,
-   "additions": 17,
-   "deletions": 10
   }
  ]
 }
