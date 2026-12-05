@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T03:00:58.170Z",
+ "generated": "2026-12-05T03:06:11.272Z",
  "repo": "zentea-qlch",
- "appVer": "261205dl71",
+ "appVer": "261205dl72",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "bc3ebcb",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T10:05:50+07:00",
+   "message": "Du lich: ten xe trong doan xe xuong dong thay vi bi cat [loai:Fix bug] [tokens:2000] [ver:261205dl72]",
+   "loai": "Fix bug",
+   "tokens": 2000,
+   "ver": "261205dl72",
+   "files": 3,
+   "additions": 6,
+   "deletions": 6
+  },
   {
    "hash": "0bace73",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 2,
    "additions": 23,
    "deletions": 3
-  },
-  {
-   "hash": "5ec276a",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-20T11:04:23+07:00",
-   "message": "LLV Vệ Sinh: fix lọc NV loại nhầm chính thức -> tự phân chia dồn 1 người",
-   "loai": "Fix bug",
-   "tokens": 1200,
-   "ver": "260817vesinh3",
-   "files": 2,
-   "additions": 6,
-   "deletions": 4
   }
  ]
 }
