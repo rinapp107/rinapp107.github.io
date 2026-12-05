@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T02:42:54.434Z",
+ "generated": "2026-12-05T02:45:38.499Z",
  "repo": "zentea-qlch",
  "appVer": "261205dl70",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "329b1fd",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T09:45:10+07:00",
+   "message": "Du lich: bo duong vong qua nuoc ngoai, gop ten duong lap trong tom tat [loai:Fix bug] [tokens:6000] [ver:261205dl70]",
+   "loai": "Fix bug",
+   "tokens": 6000,
+   "ver": "261205dl70",
+   "files": 2,
+   "additions": 11,
+   "deletions": 3
+  },
   {
    "hash": "91d6959",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 2,
    "additions": 34,
    "deletions": 7
-  },
-  {
-   "hash": "36f6ab0",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-19T12:46:42+07:00",
-   "message": "LLV Vệ Sinh cn16: thêm 2 việc ca tối làm MỖI NGÀY (Dọn nhà vệ sinh + Dọn lầu)",
-   "loai": "Thêm tính năng",
-   "tokens": 2500,
-   "ver": "260817vesinh1",
-   "files": 2,
-   "additions": 50,
-   "deletions": 2
   }
  ]
 }
