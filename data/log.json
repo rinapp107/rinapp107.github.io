@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T03:15:03.987Z",
+ "generated": "2026-12-05T03:29:13.175Z",
  "repo": "zentea-qlch",
- "appVer": "261205cv74",
+ "appVer": "261205xe75",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "30912b2",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-05T10:28:48+07:00",
+   "message": "Du lich: chon doi xe (o to, xe may, ~100 mau) tu dien muc hao + binh/pin; tinh rieng xang/dau/dien [loai:Thêm tính năng] [tokens:60000] [ver:261205xe75]",
+   "loai": "Thêm tính năng",
+   "tokens": 60000,
+   "ver": "261205xe75",
+   "files": 6,
+   "additions": 193,
+   "deletions": 46
+  },
   {
    "hash": "9d670a4",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 2,
    "additions": 16,
    "deletions": 8
-  },
-  {
-   "hash": "030cbfa",
-   "agent": "Người",
-   "author": "ZenTea Admin",
-   "date": "2026-08-20T14:46:56+07:00",
-   "message": "LLV Vệ Sinh: xét Thử việc THEO TỪNG NGÀY (hết thử việc thì vẫn chia việc)",
-   "loai": "Fix bug",
-   "tokens": 2000,
-   "ver": "260817vesinh6",
-   "files": 2,
-   "additions": 38,
-   "deletions": 7
   }
  ]
 }
