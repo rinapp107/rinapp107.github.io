@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-06T08:33:43.894Z",
+ "generated": "2026-12-06T08:38:07.033Z",
  "repo": "zentea-qlch",
- "appVer": "261206lang116",
+ "appVer": "261206lang117",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "2f73880",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-06T15:37:47+07:00",
+   "message": "Du lich: Ma soi lang GD3 - menu tron nem ca chua / tang hoa / tha tim + am thanh co nut tat [loai:Thêm tính năng] [tokens:90000] [ver:261206lang117]",
+   "loai": "Thêm tính năng",
+   "tokens": 90000,
+   "ver": "261206lang117",
+   "files": 7,
+   "additions": 139,
+   "deletions": 19
+  },
   {
    "hash": "842acfa",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 60,
    "deletions": 11
-  },
-  {
-   "hash": "d4b9bf0",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T22:34:20+07:00",
-   "message": "Theo Doi Loi POS: liet ke model Groq de chon model nhin duoc anh",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 12,
-   "deletions": 0
   }
  ]
 }
