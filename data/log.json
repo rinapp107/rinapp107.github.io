@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-06T09:14:47.745Z",
+ "generated": "2026-12-06T09:36:49.362Z",
  "repo": "zentea-qlch",
- "appVer": "261206lang119",
+ "appVer": "261206lang120",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "df3bb0a",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-06T16:36:25+07:00",
+   "message": "Du lich: phong Ma soi toan man hinh lang - bang phong, goi, chat noi tren lang + bong bong chat tren dau [loai:Thêm tính năng] [tokens:90000] [ver:261206lang120]",
+   "loai": "Thêm tính năng",
+   "tokens": 90000,
+   "ver": "261206lang120",
+   "files": 6,
+   "additions": 129,
+   "deletions": 11
+  },
   {
    "hash": "40873a6",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 7,
    "deletions": 0
-  },
-  {
-   "hash": "4d42aa0",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T23:13:10+07:00",
-   "message": "Theo Doi Loi POS: doc anh MIEN PHI bang Groq qwen3.8-27b (da thu chay that), Tesseract lam du phong",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 17,
-   "deletions": 4
   }
  ]
 }
