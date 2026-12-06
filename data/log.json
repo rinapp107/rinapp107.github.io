@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-06T08:13:13.760Z",
+ "generated": "2026-12-06T08:25:52.542Z",
  "repo": "zentea-qlch",
- "appVer": "261206lang115",
+ "appVer": "261206lang116",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "e6311c9",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-06T15:25:30+07:00",
+   "message": "Du lich: Ma soi lang GD2 - dem cham nha de ra tay + hieu ung tung vai, sang hon ma bay len, phien toa tren buc, tho san cham de ban [loai:Thêm tính năng] [tokens:110000] [ver:261206lang116]",
+   "loai": "Thêm tính năng",
+   "tokens": 110000,
+   "ver": "261206lang116",
+   "files": 6,
+   "additions": 204,
+   "deletions": 41
+  },
   {
    "hash": "ae7ba32",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 9,
    "deletions": 0
-  },
-  {
-   "hash": "122498b",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T22:32:52+07:00",
-   "message": "Theo Doi Loi POS: them moc gio, doc chu trong anh (Groq llama-4-scout), tang nhip chay 5 phut",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 60,
-   "deletions": 7
   }
  ]
 }
