@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-06T07:48:56.319Z",
+ "generated": "2026-12-06T07:58:57.758Z",
  "repo": "zentea-qlch",
- "appVer": "261206bnd113",
+ "appVer": "261206lang114",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "06a2c84",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-06T14:58:35+07:00",
+   "message": "Du lich: Ma soi lang hoat hinh GD0 - ban mau lang 2D (di lai, ngay/dem, nhan vat) [loai:Thêm tính năng] [tokens:80000] [ver:261206lang114]",
+   "loai": "Thêm tính năng",
+   "tokens": 80000,
+   "ver": "261206lang114",
+   "files": 9,
+   "additions": 480,
+   "deletions": 6
+  },
   {
    "hash": "791f079",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 3,
    "deletions": 2
-  },
-  {
-   "hash": "1a7fc13",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T21:04:34+07:00",
-   "message": "Theo Doi Loi POS: them endpoint sua tay o trong sheet (va lai du lieu ghi sai)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 13,
-   "deletions": 0
   }
  ]
 }
