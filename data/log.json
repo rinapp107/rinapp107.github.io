@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-06T07:26:55.758Z",
+ "generated": "2026-12-06T07:48:56.319Z",
  "repo": "zentea-qlch",
  "appVer": "261206bnd113",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "791f079",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-06T14:48:35+07:00",
+   "message": "Tai lieu: ke hoach Ma soi lang hoat hinh 2D (cho anh duyet) [loai:Config] [tokens:15000] [ver:261206bnd113] [WIP]",
+   "loai": "Config",
+   "tokens": 15000,
+   "ver": "261206bnd113",
+   "files": 1,
+   "additions": 94,
+   "deletions": 0
+  },
   {
    "hash": "05066f0",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 13,
    "deletions": 0
-  },
-  {
-   "hash": "947028e",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T21:02:13+07:00",
-   "message": "Fix nghiem trong: regex /s+/ (thieu backslash) an mat chu s trong moi text ghi ra sheet",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 2,
-   "deletions": 2
   }
  ]
 }
