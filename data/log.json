@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-06T06:58:21.927Z",
+ "generated": "2026-12-06T07:12:06.162Z",
  "repo": "zentea-qlch",
- "appVer": "261206loc111",
+ "appVer": "261206bnd112",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "d714564",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-06T14:11:47+07:00",
+   "message": "Du lich: them minigame Bai noi doi (2-8 nguoi, luat nhu Quan ao, goi giong dung chung) [loai:Thêm tính năng] [tokens:90000] [ver:261206bnd112]",
+   "loai": "Thêm tính năng",
+   "tokens": 90000,
+   "ver": "261206bnd112",
+   "files": 6,
+   "additions": 450,
+   "deletions": 20
+  },
   {
    "hash": "fd0a809",
    "agent": "Claude Code",
@@ -6484,19 +6497,6 @@
    "author": "Claude Code",
    "date": "2026-08-29T20:58:46+07:00",
    "message": "Theo Doi Loi POS: khong ghi de nguoi phu trach bang dau gach khi AI khong biet",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 3,
-   "deletions": 1
-  },
-  {
-   "hash": "6ebcc27",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T20:57:51+07:00",
-   "message": "Theo Doi Loi POS: siet luat trang thai 3 (chi len khi NGUOI KHAC test xac nhan dat)",
    "loai": null,
    "tokens": null,
    "ver": null,
