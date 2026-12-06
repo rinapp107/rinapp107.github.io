@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-06T09:36:49.362Z",
+ "generated": "2026-12-06T09:39:54.845Z",
  "repo": "zentea-qlch",
- "appVer": "261206lang120",
+ "appVer": "261206lang121",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "3aa142d",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-06T16:39:35+07:00",
+   "message": "Du lich: sua loi may ket Canh gon vinh vien khi tai lang loi 1 lan [loai:Fix bug] [tokens:15000] [ver:261206lang121]",
+   "loai": "Fix bug",
+   "tokens": 15000,
+   "ver": "261206lang121",
+   "files": 4,
+   "additions": 9,
+   "deletions": 6
+  },
   {
    "hash": "df3bb0a",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 20,
    "deletions": 2
-  },
-  {
-   "hash": "0c3721d",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T23:17:58+07:00",
-   "message": "Theo Doi Loi POS: them chan doan vao endpoint state (so dong API tra ve, range that su)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 7,
-   "deletions": 0
   }
  ]
 }
