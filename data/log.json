@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-06T07:12:06.162Z",
+ "generated": "2026-12-06T07:26:55.758Z",
  "repo": "zentea-qlch",
- "appVer": "261206bnd112",
+ "appVer": "261206bnd113",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "05066f0",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-06T14:26:36+07:00",
+   "message": "Du lich: phong game rong 2 cot + Bai noi doi ban ni nguoi ngoi quanh, lat bai giua ban [loai:Thêm tính năng] [tokens:60000] [ver:261206bnd113]",
+   "loai": "Thêm tính năng",
+   "tokens": 60000,
+   "ver": "261206bnd113",
+   "files": 5,
+   "additions": 101,
+   "deletions": 24
+  },
   {
    "hash": "d714564",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 2,
    "deletions": 2
-  },
-  {
-   "hash": "6ad0b5f",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T20:58:46+07:00",
-   "message": "Theo Doi Loi POS: khong ghi de nguoi phu trach bang dau gach khi AI khong biet",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 3,
-   "deletions": 1
   }
  ]
 }
