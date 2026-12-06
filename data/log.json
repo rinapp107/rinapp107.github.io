@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-05T15:32:42.044Z",
+ "generated": "2026-12-06T06:58:21.927Z",
  "repo": "zentea-qlch",
- "appVer": "261205goi110",
+ "appVer": "261206loc111",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "fd0a809",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-06T13:57:59+07:00",
+   "message": "Du lich: Goi Ma soi them loc on AI (RNNoise) co nut bat/tat [loai:Thêm tính năng] [tokens:40000] [ver:261206loc111]",
+   "loai": "Thêm tính năng",
+   "tokens": 40000,
+   "ver": "261206loc111",
+   "files": 10,
+   "additions": 108,
+   "deletions": 7
+  },
   {
    "hash": "394b399",
    "agent": "Claude Code",
@@ -6484,19 +6497,6 @@
    "author": "Claude Code",
    "date": "2026-08-29T20:57:51+07:00",
    "message": "Theo Doi Loi POS: siet luat trang thai 3 (chi len khi NGUOI KHAC test xac nhan dat)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 3,
-   "deletions": 1
-  },
-  {
-   "hash": "f5e2c11",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T20:56:56+07:00",
-   "message": "Theo Doi Loi POS: Groq reasoning_effort low + max_tokens 4000 (JSON bi cat ngang)",
    "loai": null,
    "tokens": null,
    "ver": null,
