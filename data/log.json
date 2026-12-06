@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-06T07:58:57.758Z",
+ "generated": "2026-12-06T08:08:16.388Z",
  "repo": "zentea-qlch",
  "appVer": "261206lang114",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "56b3ef6",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-06T15:07:54+07:00",
+   "message": "Du lich: Ma soi lang GD1 - may chu di lai + bieu cam thoi gian thuc (SSE, loc chong lo vai) [loai:Thêm tính năng] [tokens:40000] [ver:261206lang114]",
+   "loai": "Thêm tính năng",
+   "tokens": 40000,
+   "ver": "261206lang114",
+   "files": 1,
+   "additions": 81,
+   "deletions": 1
+  },
   {
    "hash": "06a2c84",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 62,
    "deletions": 6
-  },
-  {
-   "hash": "dc88a5e",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T21:08:59+07:00",
-   "message": "Theo Doi Loi POS: 8 tin/lan + cat bang ngan hon (Groq gioi han 8000 token/phut)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 3,
-   "deletions": 2
   }
  ]
 }
