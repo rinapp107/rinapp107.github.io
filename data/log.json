@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-06T08:46:59.947Z",
+ "generated": "2026-12-06T09:14:47.745Z",
  "repo": "zentea-qlch",
- "appVer": "261206lang118",
+ "appVer": "261206lang119",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "40873a6",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-06T16:14:23+07:00",
+   "message": "Du lich: tai lai trang mo lai dung phong tro choi + khong tu cap nhat khi dang choi / dang goi [loai:Fix bug] [tokens:40000] [ver:261206lang119]",
+   "loai": "Fix bug",
+   "tokens": 40000,
+   "ver": "261206lang119",
+   "files": 4,
+   "additions": 25,
+   "deletions": 4
+  },
   {
    "hash": "dcdd511",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 17,
    "deletions": 4
-  },
-  {
-   "hash": "858b1bb",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T23:11:45+07:00",
-   "message": "Theo Doi Loi POS: OCR mien phi bang Tesseract tren VPS + ke dong bang tren sheet + job cai tesseract",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 91,
-   "deletions": 1
   }
  ]
 }
