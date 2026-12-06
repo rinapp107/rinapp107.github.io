@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-06T08:38:07.033Z",
+ "generated": "2026-12-06T08:45:10.130Z",
  "repo": "zentea-qlch",
  "appVer": "261206lang117",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "92e4b49",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-06T15:44:49+07:00",
+   "message": "Du lich: Ma soi lang GD4 - may chu luu trang phuc nhan vat (ngoai) trong ho so nguoi [loai:Thêm tính năng] [tokens:20000] [ver:261206lang117]",
+   "loai": "Thêm tính năng",
+   "tokens": 20000,
+   "ver": "261206lang117",
+   "files": 1,
+   "additions": 14,
+   "deletions": 0
+  },
   {
    "hash": "2f73880",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 1,
    "deletions": 1
-  },
-  {
-   "hash": "373e012",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T22:35:38+07:00",
-   "message": "Theo Doi Loi POS: OCR anh bang Gemini (tai anh -> base64), du phong Claude; Groq khong co model nhin anh",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 60,
-   "deletions": 11
   }
  ]
 }
