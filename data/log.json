@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-06T08:08:16.388Z",
+ "generated": "2026-12-06T08:13:13.760Z",
  "repo": "zentea-qlch",
- "appVer": "261206lang114",
+ "appVer": "261206lang115",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "ae7ba32",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-06T15:12:55+07:00",
+   "message": "Du lich: Ma soi lang hoat hinh GD1 - lang trong phong that (di lai thoi gian thuc, dem ve nha, cham de bau, ho ma, canh gon) [loai:Thêm tính năng] [tokens:120000] [ver:261206lang115]",
+   "loai": "Thêm tính năng",
+   "tokens": 120000,
+   "ver": "261206lang115",
+   "files": 7,
+   "additions": 239,
+   "deletions": 35
+  },
   {
    "hash": "56b3ef6",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 60,
    "deletions": 7
-  },
-  {
-   "hash": "d3bbbd9",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T21:32:21+07:00",
-   "message": "Theo Doi Loi POS: chan tao dong trung lap (doi chieu tu khoa 60%) + endpoint xoa dong rac va danh lai STT",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 62,
-   "deletions": 6
   }
  ]
 }
