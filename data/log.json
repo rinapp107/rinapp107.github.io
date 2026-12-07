@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-07T07:49:46.338Z",
+ "generated": "2026-12-07T07:58:36.975Z",
  "repo": "zentea-qlch",
  "appVer": "261207lang123",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "e8287b7",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-07T14:58:11+07:00",
+   "message": "Du lich: Ma soi - may chu link moi khach ngoai chuyen (/api/dl/k) [loai:Thêm tính năng] [tokens:30000] [ver:261207lang123]",
+   "loai": "Thêm tính năng",
+   "tokens": 30000,
+   "ver": "261207lang123",
+   "files": 1,
+   "additions": 77,
+   "deletions": 2
+  },
   {
    "hash": "78fda19",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 31,
    "deletions": 0
-  },
-  {
-   "hash": "04059ea",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T23:38:31+07:00",
-   "message": "Theo Doi Loi POS: ha max_tokens Groq 4000->2200 (max_tokens tinh vao han muc 8000/phut, dang sat tran)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 3,
-   "deletions": 1
   }
  ]
 }
