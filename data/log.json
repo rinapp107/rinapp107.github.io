@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-07T07:26:41.916Z",
+ "generated": "2026-12-07T07:45:46.352Z",
  "repo": "zentea-qlch",
  "appVer": "261207lang122",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "584d002",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-07T14:45:24+07:00",
+   "message": "Du lich: Ma soi lang - may chu cho phep bao 'vao nha' [loai:Thêm tính năng] [tokens:3000] [ver:261207lang122]",
+   "loai": "Thêm tính năng",
+   "tokens": 3000,
+   "ver": "261207lang122",
+   "files": 1,
+   "additions": 1,
+   "deletions": 1
+  },
   {
    "hash": "87236cf",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 2,
    "deletions": 0
-  },
-  {
-   "hash": "97861a8",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T23:32:20+07:00",
-   "message": "Theo Doi Loi POS: chan doan liet ke dong co trang thai lech chuan",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 4,
-   "deletions": 1
   }
  ]
 }
