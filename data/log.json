@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-07T07:45:46.352Z",
+ "generated": "2026-12-07T07:49:46.338Z",
  "repo": "zentea-qlch",
- "appVer": "261207lang122",
+ "appVer": "261207lang123",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "78fda19",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-07T14:49:21+07:00",
+   "message": "Du lich: Ma soi lang - bam vao nha minh, dem zoom vao trong nha (ra ngoai ra tay), sang nguoi chet buoc ra cua guc xuong [loai:Thêm tính năng] [tokens:80000] [ver:261207lang123]",
+   "loai": "Thêm tính năng",
+   "tokens": 80000,
+   "ver": "261207lang123",
+   "files": 6,
+   "additions": 112,
+   "deletions": 16
+  },
   {
    "hash": "584d002",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 3,
    "deletions": 1
-  },
-  {
-   "hash": "607c019",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T23:37:28+07:00",
-   "message": "Tai lieu: ghi nhan he thong Theo Doi Loi POS (Zalo -> Google Sheet) vao WEB_CONTEXT",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 2,
-   "deletions": 0
   }
  ]
 }
