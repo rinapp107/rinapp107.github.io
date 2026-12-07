@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-07T08:24:08.795Z",
+ "generated": "2026-12-07T08:36:14.750Z",
  "repo": "zentea-qlch",
  "appVer": "261207lang125",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "5e0b570",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-07T15:35:51+07:00",
+   "message": "Bat lai tu gop + deploy nhanh claude/** co kiem tra (cu phap JS, tu kiem, APP_VER) [loai:Config] [tokens:15000] [ver:261207lang125]",
+   "loai": "Config",
+   "tokens": 15000,
+   "ver": "261207lang125",
+   "files": 2,
+   "additions": 89,
+   "deletions": 2
+  },
   {
    "hash": "fdd5431",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 4,
    "additions": 187,
    "deletions": 50
-  },
-  {
-   "hash": "6370cbe",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-30T01:36:36+07:00",
-   "message": "@ Cong Tac Bot Zalo + nhac nguong nho lam the [loai:Them tinh nang] [tokens:95000] [ver:260828congtac1]",
-   "loai": "Them tinh nang",
-   "tokens": 95000,
-   "ver": "260828congtac1",
-   "files": 4,
-   "additions": 480,
-   "deletions": 12
   }
  ]
 }
