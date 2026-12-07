@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-06T09:39:54.845Z",
+ "generated": "2026-12-07T07:26:41.916Z",
  "repo": "zentea-qlch",
- "appVer": "261206lang121",
+ "appVer": "261207lang122",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "87236cf",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-07T14:26:22+07:00",
+   "message": "Du lich: sua loi du-lich.js ket ban cu dl52 (2 so phien ban lech) - gop 1 bien DLV [loai:Fix bug] [tokens:20000] [ver:261207lang122]",
+   "loai": "Fix bug",
+   "tokens": 20000,
+   "ver": "261207lang122",
+   "files": 3,
+   "additions": 8,
+   "deletions": 5
+  },
   {
    "hash": "3aa142d",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 4,
    "deletions": 1
-  },
-  {
-   "hash": "4f8f37d",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T23:21:40+07:00",
-   "message": "Theo Doi Loi POS: cam doi trang thai khi khong co tin lam can cu + chan tao dong tu cau chi dao/anh khong doc duoc + them quenTin de xu ly lai",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 20,
-   "deletions": 2
   }
  ]
 }
