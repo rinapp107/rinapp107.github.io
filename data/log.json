@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-07T08:36:14.750Z",
+ "generated": "2026-12-07T08:36:37.057Z",
  "repo": "zentea-qlch",
  "appVer": "261207lang125",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "02b9d4d",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-07T15:36:15+07:00",
+   "message": "Tu gop claude/**: gop thang bang git thay vi PR [loai:Config] [tokens:3000] [ver:261207lang125]",
+   "loai": "Config",
+   "tokens": 3000,
+   "ver": "261207lang125",
+   "files": 2,
+   "additions": 10,
+   "deletions": 7
+  },
   {
    "hash": "5e0b570",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 4,
    "additions": 48,
    "deletions": 20
-  },
-  {
-   "hash": "5a4b141",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-31T00:34:32+07:00",
-   "message": "Fix vi tri Zalo -> Phan Ca: ca gay khong nhan duoc vi tri [loai:Fix bug] [tokens:75000] [ver:260831vitrifix2]",
-   "loai": "Fix bug",
-   "tokens": 75000,
-   "ver": "260831vitrifix2",
-   "files": 4,
-   "additions": 187,
-   "deletions": 50
   }
  ]
 }
