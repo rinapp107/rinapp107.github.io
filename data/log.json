@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-07T07:58:36.975Z",
+ "generated": "2026-12-07T08:07:08.529Z",
  "repo": "zentea-qlch",
- "appVer": "261207lang123",
+ "appVer": "261207lang124",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "e5af93c",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-07T15:06:45+07:00",
+   "message": "Du lich: Ma soi - moi nguoi ngoai chuyen choi qua link rieng vao phong (khach chi thay phong, nhap ten la vao) [loai:Thêm tính năng] [tokens:90000] [ver:261207lang124]",
+   "loai": "Thêm tính năng",
+   "tokens": 90000,
+   "ver": "261207lang124",
+   "files": 6,
+   "additions": 90,
+   "deletions": 14
+  },
   {
    "hash": "e8287b7",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 42,
    "deletions": 5
-  },
-  {
-   "hash": "3943ee1",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-29T23:53:00+07:00",
-   "message": "Theo Doi Loi POS: endpoint doi-soat (toan bo dong bang + toan bo tin da danh so) de kiem tra bo sot",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 31,
-   "deletions": 0
   }
  ]
 }
