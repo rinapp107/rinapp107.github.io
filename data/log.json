@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-07T09:08:21.309Z",
+ "generated": "2026-12-07T09:32:29.406Z",
  "repo": "zentea-qlch",
  "appVer": "261207lang125",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "38366c5",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-07T16:32:08+07:00",
+   "message": "Claude tren may: len web thu /app/web-thu/ truoc, anh bam 'Len web that' moi gop + deploy [loai:Config] [tokens:25000] [ver:261207lang125]",
+   "loai": "Config",
+   "tokens": 25000,
+   "ver": "261207lang125",
+   "files": 4,
+   "additions": 197,
+   "deletions": 91
+  },
   {
    "hash": "f41717d",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 126,
    "deletions": 19
-  },
-  {
-   "hash": "8332a61",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-31T13:22:23+07:00",
-   "message": "Ap lai vi tri Zalo: tach dung theo doan gio (vitriSegments) thay vi ghi phang [loai:Fix bug] [tokens:50000] [ver:260831vitriseg1]",
-   "loai": "Fix bug",
-   "tokens": 50000,
-   "ver": "260831vitriseg1",
-   "files": 3,
-   "additions": 55,
-   "deletions": 9
   }
  ]
 }
