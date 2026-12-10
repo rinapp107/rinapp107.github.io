@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-08T07:17:06.497Z",
+ "generated": "2026-12-10T13:36:06.058Z",
  "repo": "zentea-qlch",
- "appVer": "261208lang126",
+ "appVer": "261210gm127",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "def92a4",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-10T20:35:44+07:00",
+   "message": "Du lich: dan link Google Maps vao o tim dia diem (ca link rut gon) + sua hang doi tim bo qua sau loi [loai:Thêm tính năng] [tokens:40000] [ver:261210gm127]",
+   "loai": "Thêm tính năng",
+   "tokens": 40000,
+   "ver": "261210gm127",
+   "files": 5,
+   "additions": 58,
+   "deletions": 12
+  },
   {
    "hash": "c3bcd1f",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 11,
    "deletions": 0
-  },
-  {
-   "hash": "815535f",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-31T13:47:20+07:00",
-   "message": "Zalo Chat rieng: giao dien danh ba - bat/tat tung nguoi, sua cach xung ho, them nguoi tu danh sach nhan tin rieng",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 112,
-   "deletions": 4
   }
  ]
 }
