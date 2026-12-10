@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-10T14:07:22.580Z",
+ "generated": "2026-12-10T14:32:19.895Z",
  "repo": "zentea-qlch",
- "appVer": "261210xt129",
+ "appVer": "261210dan130",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "601be7c",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-10T21:31:58+07:00",
+   "message": "Du lich: dan anh xem truoc bang Ctrl+V + nut Dan anh [loai:Thêm tính năng] [tokens:15000] [ver:261210dan130]",
+   "loai": "Thêm tính năng",
+   "tokens": 15000,
+   "ver": "261210dan130",
+   "files": 4,
+   "additions": 30,
+   "deletions": 9
+  },
   {
    "hash": "14d1cea",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 60,
    "deletions": 1
-  },
-  {
-   "hash": "1759066",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-31T14:18:50+07:00",
-   "message": "Job ai-chat-nhanh: ha cache danh ba xuong 15s de gat cong tac web an lien",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 16,
-   "deletions": 0
   }
  ]
 }
