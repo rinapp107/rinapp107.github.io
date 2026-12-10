@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-10T13:57:01.749Z",
+ "generated": "2026-12-10T14:07:22.580Z",
  "repo": "zentea-qlch",
- "appVer": "261210kc128",
+ "appVer": "261210xt129",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "14d1cea",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-10T21:07:01+07:00",
+   "message": "Du lich: gan anh xem truoc cho dia diem (toi da 6, phong to khi bam) [loai:Thêm tính năng] [tokens:45000] [ver:261210xt129]",
+   "loai": "Thêm tính năng",
+   "tokens": 45000,
+   "ver": "261210xt129",
+   "files": 6,
+   "additions": 119,
+   "deletions": 15
+  },
   {
    "hash": "66dfc64",
    "agent": "Claude Code",
@@ -6489,19 +6502,6 @@
    "ver": null,
    "files": 1,
    "additions": 16,
-   "deletions": 0
-  },
-  {
-   "hash": "44a19ef",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-31T14:03:50+07:00",
-   "message": "Them job ai-chat-noi-web: module AI chat doc danh ba tu web thay vi hardcode",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 76,
    "deletions": 0
   }
  ]
