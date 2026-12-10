@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-10T13:36:06.058Z",
+ "generated": "2026-12-10T13:57:01.749Z",
  "repo": "zentea-qlch",
- "appVer": "261210gm127",
+ "appVer": "261210kc128",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "66dfc64",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-10T20:56:40+07:00",
+   "message": "Du lich: sua khoang cach giua cac diem bi mat (diem khong vi tri luu thanh 0,0) + tinh tung chang khi loi [loai:Fix bug] [tokens:35000] [ver:261210kc128]",
+   "loai": "Fix bug",
+   "tokens": 35000,
+   "ver": "261210kc128",
+   "files": 5,
+   "additions": 29,
+   "deletions": 11
+  },
   {
    "hash": "def92a4",
    "agent": "Claude Code",
@@ -6489,19 +6502,6 @@
    "ver": null,
    "files": 1,
    "additions": 76,
-   "deletions": 0
-  },
-  {
-   "hash": "71762df",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-31T14:02:06+07:00",
-   "message": "Them console job ai-chat-show de xem module AI chat ca nhan truoc khi va",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 11,
    "deletions": 0
   }
  ]
