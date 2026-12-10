@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-10T14:32:19.895Z",
+ "generated": "2026-12-10T14:38:24.754Z",
  "repo": "zentea-qlch",
- "appVer": "261210dan130",
+ "appVer": "261210sx131",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "bd8a046",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-10T21:37:57+07:00",
+   "message": "Du lich: sua lich trinh khong xep theo gio (2 ham gioPhut trung ten) [loai:Fix bug] [tokens:12000] [ver:261210sx131]",
+   "loai": "Fix bug",
+   "tokens": 12000,
+   "ver": "261210sx131",
+   "files": 4,
+   "additions": 6,
+   "deletions": 5
+  },
   {
    "hash": "601be7c",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 11,
    "deletions": 0
-  },
-  {
-   "hash": "d268e12",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-31T14:23:14+07:00",
-   "message": "Chat rieng: lay goi y tu DANH BA ZALO that (route /friends tren listener) thay vi doan tu inbox",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 60,
-   "deletions": 1
   }
  ]
 }
