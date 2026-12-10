@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-10T15:00:55.323Z",
+ "generated": "2026-12-10T15:05:19.674Z",
  "repo": "zentea-qlch",
- "appVer": "261210bc132",
+ "appVer": "261210bc133",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "97f02e8",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2026-12-10T22:04:58+07:00",
+   "message": "Du lich: khung binh chon ghi ro chang 'tu <diem>', nut Chot gon [loai:Fix bug] [tokens:8000] [ver:261210bc133]",
+   "loai": "Fix bug",
+   "tokens": 8000,
+   "ver": "261210bc133",
+   "files": 5,
+   "additions": 11,
+   "deletions": 8
+  },
   {
    "hash": "cdd6bf8",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 8,
    "deletions": 0
-  },
-  {
-   "hash": "ac51e1b",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-31T14:26:07+07:00",
-   "message": "Chat rieng: o tim kiem trong danh ba Zalo (424 nguoi) + hien so luong",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 24,
-   "deletions": 7
   }
  ]
 }
