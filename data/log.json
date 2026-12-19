@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-19T06:25:17.752Z",
+ "generated": "2026-12-19T06:32:05.060Z",
  "repo": "zentea-qlch",
- "appVer": "261219ms136",
+ "appVer": "261219ms138",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "9e474f9",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-19T13:30:52+07:00",
+   "message": "Sua ?v= zalo-ai.js de bam duoc nut Ma soi + nang cap do hoa lang [loai:Fix bug] [tokens:12000] [ver:261219ms138]",
+   "loai": "Fix bug",
+   "tokens": 12000,
+   "ver": "261219ms138",
+   "files": 4,
+   "additions": 98,
+   "deletions": 51
+  },
   {
    "hash": "02d95db",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 98,
    "deletions": 21
-  },
-  {
-   "hash": "e984dde",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-31T16:39:17+07:00",
-   "message": "Gia co nhan dien tin ca nhan (them dieu kien du phong threadId === uid nguoi gui)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 23,
-   "deletions": 0
   }
  ]
 }
