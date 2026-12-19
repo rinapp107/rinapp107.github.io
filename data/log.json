@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-19T06:32:05.060Z",
+ "generated": "2026-12-19T06:36:10.765Z",
  "repo": "zentea-qlch",
- "appVer": "261219ms138",
+ "appVer": "261219ms139",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "27e2c0e",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-19T13:35:38+07:00",
+   "message": "An o ten hien thi khi o tab Dang nhap Ma soi [loai:Fix bug] [tokens:6000] [ver:261219ms139]",
+   "loai": "Fix bug",
+   "tokens": 6000,
+   "ver": "261219ms139",
+   "files": 3,
+   "additions": 4,
+   "deletions": 3
+  },
   {
    "hash": "9e474f9",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 43,
    "deletions": 0
-  },
-  {
-   "hash": "2b907ec",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-31T16:49:50+07:00",
-   "message": "Phan Ca: mot ca nhieu vi tri hien thanh nhieu CARD DOC LAP thay vi chen chu trong 1 card [loai:Fix bug] [tokens:60000] [ver:260831vitricard1]",
-   "loai": "Fix bug",
-   "tokens": 60000,
-   "ver": "260831vitricard1",
-   "files": 3,
-   "additions": 98,
-   "deletions": 21
   }
  ]
 }
