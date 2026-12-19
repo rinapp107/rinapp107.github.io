@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-10T15:05:19.674Z",
+ "generated": "2026-12-19T05:58:11.884Z",
  "repo": "zentea-qlch",
- "appVer": "261210bc133",
+ "appVer": "261219ms134",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "cde7c78",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-19T12:55:25+07:00",
+   "message": "Nang cap giao dien, hieu ung chuyen canh va HUD game Ma soi (Goi 1) [loai:Thêm tính năng] [tokens:18000] [ver:261219ms134]",
+   "loai": "Thêm tính năng",
+   "tokens": 18000,
+   "ver": "261219ms134",
+   "files": 6,
+   "additions": 179,
+   "deletions": 37
+  },
   {
    "hash": "97f02e8",
    "agent": "Claude Code",
@@ -6489,19 +6502,6 @@
    "ver": null,
    "files": 1,
    "additions": 35,
-   "deletions": 0
-  },
-  {
-   "hash": "2587c96",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-31T14:53:25+07:00",
-   "message": "Them job ai-chat-wiring de xem listener quyet dinh goi AI the nao",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 8,
    "deletions": 0
   }
  ]
