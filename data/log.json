@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-19T06:38:44.618Z",
+ "generated": "2026-12-19T06:40:48.323Z",
  "repo": "zentea-qlch",
- "appVer": "261219ms140",
+ "appVer": "261219ms141",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "bd3ade7",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-19T13:40:11+07:00",
+   "message": "Them man hinh tai loading hinh con soi dang chay [loai:Thêm tính năng] [tokens:8000] [ver:261219ms141]",
+   "loai": "Thêm tính năng",
+   "tokens": 8000,
+   "ver": "261219ms141",
+   "files": 4,
+   "additions": 45,
+   "deletions": 5
+  },
   {
    "hash": "0f73892",
    "agent": "Antigravity",
@@ -6489,19 +6502,6 @@
    "ver": null,
    "files": 1,
    "additions": 25,
-   "deletions": 0
-  },
-  {
-   "hash": "f5dc4e0",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-31T16:52:28+07:00",
-   "message": "Them job xem persona de tim nguyen nhan AI tra 400",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 11,
    "deletions": 0
   }
  ]
