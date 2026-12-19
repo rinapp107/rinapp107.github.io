@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-19T07:38:03.677Z",
+ "generated": "2026-12-19T07:44:40.150Z",
  "repo": "zentea-qlch",
- "appVer": "261219ms143",
+ "appVer": "261219ms144",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "383b761",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-19T14:43:59+07:00",
+   "message": "Sua loi taiDs() ve lai ca sanh lam mat chu khi dang nhap mat khau/ma phong [loai:Fix bug] [tokens:6000] [ver:261219ms144]",
+   "loai": "Fix bug",
+   "tokens": 6000,
+   "ver": "261219ms144",
+   "files": 3,
+   "additions": 20,
+   "deletions": 9
+  },
   {
    "hash": "22032ee",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 4,
    "additions": 35,
    "deletions": 7
-  },
-  {
-   "hash": "c0f2258",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-08-31T17:51:49+07:00",
-   "message": "Them job doi soat nho-lam-the toan thang 08 cn16: giver con giu ca / receiver chua nhan ca [loai:Config] [tokens:20000]",
-   "loai": "Config",
-   "tokens": 20000,
-   "ver": null,
-   "files": 1,
-   "additions": 45,
-   "deletions": 0
   }
  ]
 }
