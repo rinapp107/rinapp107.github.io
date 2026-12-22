@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-22T12:44:52.356Z",
+ "generated": "2026-12-22T13:54:07.202Z",
  "repo": "zentea-qlch",
- "appVer": "261222xc5",
+ "appVer": "261222xc6",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "37c867e",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-22T20:53:39+07:00",
+   "message": "Sửa giao diện Xem chung trên điện thoại và thêm nút Zoom/Phóng to [loai:Fix bug] [tokens:8000] [ver:261222xc6]",
+   "loai": "Fix bug",
+   "tokens": 8000,
+   "ver": "261222xc6",
+   "files": 4,
+   "additions": 81,
+   "deletions": 19
+  },
   {
    "hash": "912d285",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 9,
    "deletions": 5
-  },
-  {
-   "hash": "466e6c3",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T11:28:42+07:00",
-   "message": "Chuyen can: tra thang Phan Ca de biet ca nho la chinh thuc hay ho tro (doc nguoc qua nguoi lam the) + chot caGocLoai luc duyet",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 87,
-   "deletions": 12
   }
  ]
 }
