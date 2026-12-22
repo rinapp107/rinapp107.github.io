@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-22T11:01:26.435Z",
+ "generated": "2026-12-22T11:11:08.250Z",
  "repo": "zentea-qlch",
- "appVer": "261222bento3",
+ "appVer": "261222vsoff",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "088f680",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-22T18:10:31+07:00",
+   "message": "Tat lich ve sinh va tu dong nhac trong Zalo Chat [loai:Config] [tokens:6000] [ver:261222vsoff]",
+   "loai": "Config",
+   "tokens": 6000,
+   "ver": "261222vsoff",
+   "files": 3,
+   "additions": 6,
+   "deletions": 11
+  },
   {
    "hash": "43f7335",
    "agent": "Antigravity",
@@ -6489,19 +6502,6 @@
    "ver": null,
    "files": 3,
    "additions": 30,
-   "deletions": 6
-  },
-  {
-   "hash": "947c1b2",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T09:43:08+07:00",
-   "message": "Bien ban hang loat: dem dung lan thu may trong thang + lay muc xu ly NANG NHAT (di tre lan 2 = tru chuyen can)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 22,
    "deletions": 6
   }
  ]
