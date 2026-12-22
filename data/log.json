@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-22T13:54:07.202Z",
+ "generated": "2026-12-22T14:13:52.193Z",
  "repo": "zentea-qlch",
- "appVer": "261222xc6",
+ "appVer": "261222xc7",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "41bcc6b",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-22T21:13:23+07:00",
+   "message": "Sửa lỗi màn hình đen khi gọi Video WebRTC Xem chung (nạp TURN trước, hàng chờ ICE, giữ DOM video) [loai:Fix bug] [tokens:7000] [ver:261222xc7]",
+   "loai": "Fix bug",
+   "tokens": 7000,
+   "ver": "261222xc7",
+   "files": 2,
+   "additions": 62,
+   "deletions": 24
+  },
   {
    "hash": "37c867e",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 23,
    "deletions": 3
-  },
-  {
-   "hash": "ab993fe",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T12:09:04+07:00",
-   "message": "De xuat bien ban: Loi cham cong khong bao gio len de xuat vi danh muc chua co nhom do - them ban du phong",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 9,
-   "deletions": 5
   }
  ]
 }
