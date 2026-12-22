@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-22T10:54:36.083Z",
+ "generated": "2026-12-22T11:01:26.435Z",
  "repo": "zentea-qlch",
- "appVer": "261222bento2",
+ "appVer": "261222bento3",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "43f7335",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-22T18:00:58+07:00",
+   "message": "Nang cap Asymmetric Hero Bento, hinh nen bau troi xanh lam va hieu ung 3D Tilt [loai:Thêm tính năng] [tokens:10000] [ver:261222bento3]",
+   "loai": "Thêm tính năng",
+   "tokens": 10000,
+   "ver": "261222bento3",
+   "files": 7,
+   "additions": 217,
+   "deletions": 82
+  },
   {
    "hash": "b6cc7c8",
    "agent": "Antigravity",
@@ -6489,19 +6502,6 @@
    "ver": null,
    "files": 3,
    "additions": 22,
-   "deletions": 6
-  },
-  {
-   "hash": "85c494e",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T09:38:32+07:00",
-   "message": "Bien ban hang loat: Quen cham cong mac dinh TRU 50% LCB ca hom do (lay % tu cau hinh Nhat Ky) thay vi Nhac nho",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 16,
    "deletions": 6
   }
  ]
