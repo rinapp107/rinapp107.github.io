@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-22T14:26:30.659Z",
+ "generated": "2026-12-22T15:08:28.400Z",
  "repo": "zentea-qlch",
- "appVer": "261222xc8",
+ "appVer": "261222xc9",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "c7f4c4b",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-22T22:07:55+07:00",
+   "message": "Đưa Hàng chờ lên nút tam giác góc phải video và sửa cuộn mượt trên điện thoại [loai:Fix bug] [tokens:8000] [ver:261222xc9]",
+   "loai": "Fix bug",
+   "tokens": 8000,
+   "ver": "261222xc9",
+   "files": 3,
+   "additions": 59,
+   "deletions": 18
+  },
   {
    "hash": "de791a6",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 22,
    "deletions": 0
-  },
-  {
-   "hash": "351d646",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T12:29:24+07:00",
-   "message": "nk-backfill: them bo loc chi nhanh / chi loi cham cong / khoang ngay / gioi han (truoc day quet trang toan he thong)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 32,
-   "deletions": 2
   }
  ]
 }
