@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-22T14:13:52.193Z",
+ "generated": "2026-12-22T14:26:30.659Z",
  "repo": "zentea-qlch",
- "appVer": "261222xc7",
+ "appVer": "261222xc8",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "de791a6",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-22T21:26:00+07:00",
+   "message": "Thêm Dây thừng treo ảnh Polaroid, Album ghi ngày và Hình nền phòng [loai:Thêm tính năng] [tokens:18000] [ver:261222xc8]",
+   "loai": "Thêm tính năng",
+   "tokens": 18000,
+   "ver": "261222xc8",
+   "files": 8,
+   "additions": 508,
+   "deletions": 27
+  },
   {
    "hash": "41bcc6b",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 32,
    "deletions": 2
-  },
-  {
-   "hash": "eac9f1f",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T12:13:55+07:00",
-   "message": "Zalo NK: tin bao quen/hu dien thoai, het pin, khong cham cong duoc bi cong loc chan -> khong tao de xuat; mo rong tu khoa + bat theo y nghia + day AI phan loai loi_cham_cong kem CA",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 23,
-   "deletions": 3
   }
  ]
 }
