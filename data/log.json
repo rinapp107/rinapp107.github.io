@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-22T11:11:08.250Z",
+ "generated": "2026-12-22T11:23:21.139Z",
  "repo": "zentea-qlch",
- "appVer": "261222vsoff",
+ "appVer": "261222ms10",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "1a94d39",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-22T18:22:44+07:00",
+   "message": "Nang cap Ma soi: bo 3D giu Lang 2D, them Soi tien tri, Gia lang, Ban soi va hieu ung [loai:Thêm tính năng] [tokens:15000] [ver:261222ms10]",
+   "loai": "Thêm tính năng",
+   "tokens": 15000,
+   "ver": "261222ms10",
+   "files": 5,
+   "additions": 206,
+   "deletions": 94
+  },
   {
    "hash": "088f680",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 16,
    "deletions": 5
-  },
-  {
-   "hash": "67fdaee",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T09:46:27+07:00",
-   "message": "Bien ban hang loat: ghi DU cac muc xu ly ap dung cho cung mot lan (vd Tru diem + Cam ket)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 30,
-   "deletions": 6
   }
  ]
 }
