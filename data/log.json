@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-22T11:23:21.139Z",
+ "generated": "2026-12-22T11:38:18.753Z",
  "repo": "zentea-qlch",
- "appVer": "261222ms10",
+ "appVer": "261222ms11",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "cb42ded",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-22T18:37:49+07:00",
+   "message": "Nâng cấp hoạt cảnh Làng Hoạt Hình 2D và chế độ Test Ma sói [loai:Thêm tính năng] [tokens:12000] [ver:261222ms11]",
+   "loai": "Thêm tính năng",
+   "tokens": 12000,
+   "ver": "261222ms11",
+   "files": 6,
+   "additions": 134,
+   "deletions": 23
+  },
   {
    "hash": "1a94d39",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 16,
    "deletions": 16
-  },
-  {
-   "hash": "f9315cb",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T10:07:00+07:00",
-   "message": "Bien ban hang loat: hien loi ro rang khi bam Tao bien ban that bai (truoc day nuot loi im lang)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 16,
-   "deletions": 5
   }
  ]
 }
