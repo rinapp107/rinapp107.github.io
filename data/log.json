@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-22T11:38:18.753Z",
+ "generated": "2026-12-22T12:12:24.103Z",
  "repo": "zentea-qlch",
- "appVer": "261222ms11",
+ "appVer": "261222tg1",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "473eebb",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-22T19:11:57+07:00",
+   "message": "Thêm Thế giới của riêng ta dùng chung tài khoản cho Xem chung, Ma sói, Du lịch [loai:Thêm tính năng] [tokens:15000] [ver:261222tg1]",
+   "loai": "Thêm tính năng",
+   "tokens": 15000,
+   "ver": "261222tg1",
+   "files": 13,
+   "additions": 384,
+   "deletions": 19
+  },
   {
    "hash": "cb42ded",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 18,
    "deletions": 6
-  },
-  {
-   "hash": "97b5a1a",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T10:13:20+07:00",
-   "message": "Fix ReferenceError _lanThu: khoi dem so lan bi chen nham vao ham khac (trung chuoi const items), da dua ve dung openBulkVioModal",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 16,
-   "deletions": 16
   }
  ]
 }
