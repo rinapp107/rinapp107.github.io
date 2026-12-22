@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-22T10:17:58.769Z",
+ "generated": "2026-12-22T10:54:36.083Z",
  "repo": "zentea-qlch",
- "appVer": "261222bento1",
+ "appVer": "261222bento2",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "b6cc7c8",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-22T17:54:04+07:00",
+   "message": "Them nen xanh lam chuyen sac va song nhe cho trang chon Rin [loai:Thêm tính năng] [tokens:5000] [ver:261222bento2]",
+   "loai": "Thêm tính năng",
+   "tokens": 5000,
+   "ver": "261222bento2",
+   "files": 3,
+   "additions": 35,
+   "deletions": 25
+  },
   {
    "hash": "127a60a",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 16,
    "deletions": 6
-  },
-  {
-   "hash": "7b161f1",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-01T16:45:16+07:00",
-   "message": "Excel/Phan Ca: bo khung gio thua trong o VI TRI khi ca khong bi tach [loai:Fix bug] [tokens:15000] [ver:260901vtsummary1]",
-   "loai": "Fix bug",
-   "tokens": 15000,
-   "ver": "260901vtsummary1",
-   "files": 3,
-   "additions": 12,
-   "deletions": 3
   }
  ]
 }
