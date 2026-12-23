@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-23T02:58:47.154Z",
+ "generated": "2026-12-23T07:25:49.870Z",
  "repo": "zentea-qlch",
- "appVer": "261223kt2",
+ "appVer": "261223kt3",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "8b400b0",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-23T14:23:39+07:00",
+   "message": "Kiot 3D v3: gian trien lam Octanorm 6x3 that, trinh thiet ke quay/vat lieu/du toan, POS va chup anh [loai:Thêm tính năng] [tokens:18000] [ver:261223kt3]",
+   "loai": "Thêm tính năng",
+   "tokens": 18000,
+   "ver": "261223kt3",
+   "files": 5,
+   "additions": 821,
+   "deletions": 341
+  },
   {
    "hash": "e4747db",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 48,
    "deletions": 6
-  },
-  {
-   "hash": "d9d1366",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T15:50:54+07:00",
-   "message": "Nhan tin RIENG vao Nhat Ky: listener chuyen tin 1-1 (kind:dm), backend loc tin cong viec + suy ra chi nhanh tu nguoi gui",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 98,
-   "deletions": 0
   }
  ]
 }
