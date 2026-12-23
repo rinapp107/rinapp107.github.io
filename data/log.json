@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-23T02:33:42.964Z",
+ "generated": "2026-12-23T02:58:47.154Z",
  "repo": "zentea-qlch",
- "appVer": "261223kt1",
+ "appVer": "261223kt2",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "e4747db",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-23T09:56:55+07:00",
+   "message": "Kiot 3D v2: do hoa PBR, anh that banner/khan ban/menu va vat dung chi tiet [loai:Thêm tính năng] [tokens:15000] [ver:261223kt2]",
+   "loai": "Thêm tính năng",
+   "tokens": 15000,
+   "ver": "261223kt2",
+   "files": 9,
+   "additions": 447,
+   "deletions": 341
+  },
   {
    "hash": "c0f5a3f",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 98,
    "deletions": 0
-  },
-  {
-   "hash": "7d4c8cf",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T15:32:25+07:00",
-   "message": "Job nk-loicc-cn16: liet ke ca qcc de doi soat day du",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 3,
-   "deletions": 3
   }
  ]
 }
