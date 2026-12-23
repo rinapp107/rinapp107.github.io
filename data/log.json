@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-23T07:25:49.870Z",
+ "generated": "2026-12-23T07:46:07.720Z",
  "repo": "zentea-qlch",
- "appVer": "261223kt3",
+ "appVer": "261223kt4",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "f398fa2",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-23T14:45:07+07:00",
+   "message": "Sua loi export window.KIOT3D khien /?kiot=1 khong mo duoc [loai:Fix bug] [tokens:3000] [ver:261223kt4]",
+   "loai": "Fix bug",
+   "tokens": 3000,
+   "ver": "261223kt4",
+   "files": 3,
+   "additions": 4,
+   "deletions": 4
+  },
   {
    "hash": "8b400b0",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 14,
    "deletions": 2
-  },
-  {
-   "hash": "b3d9018",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T15:55:26+07:00",
-   "message": "Tin rieng: duyet HET chi nhanh roi moi ket luan, ten khop nhieu nguoi thi BO QUA (tranh gan nham) + job xoa ban nhap test",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 48,
-   "deletions": 6
   }
  ]
 }
