@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-25T14:55:13.257Z",
+ "generated": "2026-12-25T15:07:53.072Z",
  "repo": "zentea-qlch",
  "appVer": "261223kt4",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "041349d",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-25T22:07:21+07:00",
+   "message": "Thêm Cảnh Cây Thông Noel tương tác + Chuyển cảnh Cây thông + nền Bokeh đồ họa cao cấp [loai:Thêm tính năng] [tokens:15000] [ver:261223kt4]",
+   "loai": "Thêm tính năng",
+   "tokens": 15000,
+   "ver": "261223kt4",
+   "files": 3,
+   "additions": 697,
+   "deletions": 141
+  },
   {
    "hash": "569c329",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 23,
    "deletions": 0
-  },
-  {
-   "hash": "4f5ff9e",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T16:03:27+07:00",
-   "message": "NK parse: day AI quy doi ngay tuong doi (hom qua/hom kia/sang nay) ra ngay that - truoc day ghi nham thanh ngay gui tin",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 1,
-   "deletions": 1
   }
  ]
 }
