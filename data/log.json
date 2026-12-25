@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-25T14:32:51.243Z",
+ "generated": "2026-12-25T14:55:13.257Z",
  "repo": "zentea-qlch",
  "appVer": "261223kt4",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "569c329",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-25T21:54:44+07:00",
+   "message": "Nâng cấp thiệp Noel thành 6 cảnh điện ảnh + Intro Ông già Noel tuần lộc + nhạc đa âm 3 bài [loai:Thêm tính năng] [tokens:16000] [ver:261223kt4]",
+   "loai": "Thêm tính năng",
+   "tokens": 16000,
+   "ver": "261223kt4",
+   "files": 3,
+   "additions": 1601,
+   "deletions": 1198
+  },
   {
    "hash": "141d629",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 1,
    "deletions": 1
-  },
-  {
-   "hash": "1719a2a",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T16:01:32+07:00",
-   "message": "Them job pc-tra-ca: tra lich Phan Ca that cua 1 NV trong 1 ngay (khong doan ca)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 31,
-   "deletions": 0
   }
  ]
 }
