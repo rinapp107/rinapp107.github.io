@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-23T07:46:07.720Z",
+ "generated": "2026-12-25T14:32:51.243Z",
  "repo": "zentea-qlch",
  "appVer": "261223kt4",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "141d629",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-25T21:26:32+07:00",
+   "message": "Thêm thiệp Giáng Sinh tương tác + 2 mini-game tại /merrychristmas [loai:Thêm tính năng] [tokens:12000] [ver:261223kt4]",
+   "loai": "Thêm tính năng",
+   "tokens": 12000,
+   "ver": "261223kt4",
+   "files": 34,
+   "additions": 2185,
+   "deletions": 1
+  },
   {
    "hash": "f398fa2",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 31,
    "deletions": 0
-  },
-  {
-   "hash": "a9c822e",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T15:57:48+07:00",
-   "message": "Tin rieng: khop ten CHAT CHE (trung tuyet doi tung chu) - ham cu cho lech 1 ky tu nen cuong khop tuong, gan nham nguoi",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 14,
-   "deletions": 2
   }
  ]
 }
