@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-26T01:32:55.074Z",
+ "generated": "2026-12-26T02:32:26.687Z",
  "repo": "zentea-qlch",
  "appVer": "261223kt4",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "5079a68",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-26T09:31:57+07:00",
+   "message": "Cập nhật WEB_CONTEXT & kích hoạt đồng bộ VPS/PM2 cho API gắn ảnh /merrychristmas [loai:Deploy] [tokens:5000] [ver:261223kt4]",
+   "loai": "Deploy",
+   "tokens": 5000,
+   "ver": "261223kt4",
+   "files": 2,
+   "additions": 3,
+   "deletions": 2
+  },
   {
    "hash": "542f691",
    "agent": "Antigravity",
@@ -6489,19 +6502,6 @@
    "ver": null,
    "files": 1,
    "additions": 10,
-   "deletions": 0
-  },
-  {
-   "hash": "2c9f8e9",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T17:32:57+07:00",
-   "message": "Them job nk-pending-cn16 de soi ban ghi cho duyet",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 23,
    "deletions": 0
   }
  ]
