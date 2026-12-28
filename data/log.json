@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-28T08:05:06.391Z",
+ "generated": "2026-12-28T10:46:40.879Z",
  "repo": "zentea-qlch",
  "appVer": "261223kt4",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "e13a0ba",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-28T17:46:11+07:00",
+   "message": "Hợp nhất Mùa Đông & Mùa Xuân thành Web Love Story xuyên năm tháng (/lovestory) + API tự thêm/sửa/xoá/lưu (PIN 2912) [loai:Thêm tính năng] [tokens:24000] [ver:261223kt4]",
+   "loai": "Thêm tính năng",
+   "tokens": 24000,
+   "ver": "261223kt4",
+   "files": 7,
+   "additions": 2682,
+   "deletions": 8
+  },
   {
    "hash": "d9a84db",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 2,
    "additions": 14,
    "deletions": 11
-  },
-  {
-   "hash": "de26100",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T17:37:25+07:00",
-   "message": "Job nk-sua-hieu -> xoa ban ghi loi cham cong sai ngay 03/08 cua Hieu",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 4,
-   "deletions": 9
   }
  ]
 }
