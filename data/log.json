@@ -1,9 +1,22 @@
 {
- "generated": "2026-12-26T02:32:26.687Z",
+ "generated": "2026-12-28T08:05:06.391Z",
  "repo": "zentea-qlch",
  "appVer": "261223kt4",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "d9a84db",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2026-12-28T15:04:40+07:00",
+   "message": "Thêm Thiệp Xuân 2027 Love Story (/happynewyear, 5 nền vẽ, 2 Game Tết, 6 bài nhạc, gắn ảnh Xuân) & mốc 1 năm 29/12/2025 cho cả 2 thiệp [loai:Thêm tính năng] [tokens:24000] [ver:261223kt4]",
+   "loai": "Thêm tính năng",
+   "tokens": 24000,
+   "ver": "261223kt4",
+   "files": 15,
+   "additions": 2222,
+   "deletions": 11
+  },
   {
    "hash": "5079a68",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 4,
    "deletions": 9
-  },
-  {
-   "hash": "eaa96ee",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T17:35:36+07:00",
-   "message": "Fix goc: loi_cham_cong/ndx lay NGAY va CA tu tin nhan (AI doc dung) thay vi ngay gui tin + ca mac dinh trong ho so",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 10,
-   "deletions": 0
   }
  ]
 }
