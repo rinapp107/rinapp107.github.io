@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-01T13:08:17.733Z",
+ "generated": "2027-01-01T15:13:51.216Z",
  "repo": "zentea-qlch",
- "appVer": "270101fb3",
+ "appVer": "270101fb4",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "4f1b5fe",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-01T22:13:18+07:00",
+   "message": "Nâng cấp Workflow Facebook với 3 Agent chấm chéo (Biên tập ↔ Kiểm duyệt → Tổng biên tập soi ảnh), Fact Sheet, khoá chống đăng đúp và Kill Switch [loai:Thêm tính năng] [tokens:20000] [ver:270101fb4]",
+   "loai": "Thêm tính năng",
+   "tokens": 20000,
+   "ver": "270101fb4",
+   "files": 6,
+   "additions": 427,
+   "deletions": 63
+  },
   {
    "hash": "e920a68",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 1,
    "deletions": 1
-  },
-  {
-   "hash": "33388e3",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T18:16:05+07:00",
-   "message": "Them job nk-don-cokhoa: don co khoa _nkBusy bi ghi nham vao CSDL moi chi nhanh",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 32,
-   "deletions": 0
   }
  ]
 }
