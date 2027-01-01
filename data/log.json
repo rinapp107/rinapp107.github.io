@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-01T11:45:30.815Z",
+ "generated": "2027-01-01T12:25:45.000Z",
  "repo": "zentea-qlch",
- "appVer": "270101fb2",
+ "appVer": "270101nobg1",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "fefebf4",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-01T19:22:01+07:00",
+   "message": "Gỡ hình nền bầu trời app/chon-bg.svg ở trang chọn Rin, chuyển sang nền sáng gọn gàng [loai:Refactor] [tokens:5000] [ver:270101nobg1]",
+   "loai": "Refactor",
+   "tokens": 5000,
+   "ver": "270101nobg1",
+   "files": 7,
+   "additions": 20,
+   "deletions": 122
+  },
   {
    "hash": "f022aee",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 30,
    "deletions": 10
-  },
-  {
-   "hash": "7f2a4aa",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T17:56:41+07:00",
-   "message": "Duyet Nhat Ky: bit cua thoat im lang (!rec, _nkBusy ket) + moc theo doi tien trinh",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 34,
-   "deletions": 5
   }
  ]
 }
