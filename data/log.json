@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-01T10:52:44.371Z",
+ "generated": "2027-01-01T11:45:30.815Z",
  "repo": "zentea-qlch",
- "appVer": "270101fb1",
+ "appVer": "270101fb2",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "f022aee",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-01T18:44:48+07:00",
+   "message": "Thêm chức năng dán link tải video kiểu FDown (Facebook, X, Instagram, Threads, TikTok) trong tab Facebook [loai:Thêm tính năng] [tokens:22000] [ver:270101fb2]",
+   "loai": "Thêm tính năng",
+   "tokens": 22000,
+   "ver": "270101fb2",
+   "files": 8,
+   "additions": 705,
+   "deletions": 12
+  },
   {
    "hash": "f076377",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 34,
    "deletions": 5
-  },
-  {
-   "hash": "d804c2e",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T17:52:39+07:00",
-   "message": "Them job nk-xoa-id: xoa ban de xuat NK chua duyet theo danh sach id",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 2,
-   "additions": 32,
-   "deletions": 0
   }
  ]
 }
