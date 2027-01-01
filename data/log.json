@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-01T12:25:45.000Z",
+ "generated": "2027-01-01T13:08:17.733Z",
  "repo": "zentea-qlch",
- "appVer": "270101nobg1",
+ "appVer": "270101fb3",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "e920a68",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-01T20:05:19+07:00",
+   "message": "Thêm Workflow Tự động Facebook: kết nối Meta Graph API (mã hoá AES-256), AI tự soạn bài sẵn vào hàng chờ duyệt và tự đăng đúng giờ [loai:Thêm tính năng] [tokens:24000] [ver:270101fb3]",
+   "loai": "Thêm tính năng",
+   "tokens": 24000,
+   "ver": "270101fb3",
+   "files": 7,
+   "additions": 773,
+   "deletions": 13
+  },
   {
    "hash": "fefebf4",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 32,
    "deletions": 0
-  },
-  {
-   "hash": "c79ea46",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T18:15:26+07:00",
-   "message": "Sua goc: co khoa _nkBusy bi ghi vao CSDL lam khoa chet nut Duyet vinh vien",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 30,
-   "deletions": 10
   }
  ]
 }
