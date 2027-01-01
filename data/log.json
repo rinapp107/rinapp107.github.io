@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-01T17:55:03.135Z",
+ "generated": "2027-01-01T18:05:30.433Z",
  "repo": "zentea-qlch",
- "appVer": "270102fbdate1",
+ "appVer": "270102fbnews1",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "f9351d3",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-02T01:05:09+07:00",
+   "message": "Them tab Tin Bien Hoa chinh thong + thoi tiet tu dong va luong tu dong Render video ffmpeg chuan Fanpage [loai:Thêm tính năng] [tokens:15000] [ver:270102fbnews1]",
+   "loai": "Thêm tính năng",
+   "tokens": 15000,
+   "ver": "270102fbnews1",
+   "files": 6,
+   "additions": 691,
+   "deletions": 8
+  },
   {
    "hash": "f27ff4a",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 4,
    "additions": 6,
    "deletions": 6
-  },
-  {
-   "hash": "fb5d63b",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-03T08:54:34+07:00",
-   "message": "Them bac Gemini 2.5 Flash-Lite vao chuoi AI: han muc free rieng, cung key cu",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 17,
-   "deletions": 2
   }
  ]
 }
