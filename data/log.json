@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-01T18:17:59.399Z",
+ "generated": "2027-01-01T18:45:44.301Z",
  "repo": "zentea-qlch",
- "appVer": "270102cfimg1",
+ "appVer": "270102cfimg2",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "b864583",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-02T01:45:24+07:00",
+   "message": "Sua ham modal trong hop cau hinh Cloudflare AI (moHop -> modal) [loai:Fix bug] [tokens:3000] [ver:270102cfimg2]",
+   "loai": "Fix bug",
+   "tokens": 3000,
+   "ver": "270102cfimg2",
+   "files": 3,
+   "additions": 28,
+   "deletions": 19
+  },
   {
    "hash": "bed1132",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 1,
    "deletions": 1
-  },
-  {
-   "hash": "cf09f7e",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-03T09:42:25+07:00",
-   "message": "Zalo NK: tin trung ban ghi da co khong bi bot hoi lai 'chua du thong tin' nua",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 12,
-   "deletions": 4
   }
  ]
 }
