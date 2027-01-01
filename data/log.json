@@ -1,9 +1,35 @@
 {
- "generated": "2026-12-28T10:46:40.879Z",
+ "generated": "2027-01-01T10:38:10.249Z",
  "repo": "zentea-qlch",
- "appVer": "261223kt4",
+ "appVer": "270101fb1",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "1df083f",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-01T17:37:22+07:00",
+   "message": "Thêm tab Kho Content Facebook (nhiều trang, Kanban, lịch, kho ảnh/video, AI caption/ảnh/Reels) [loai:Thêm tính năng] [tokens:28000] [ver:270101fb1]",
+   "loai": "Thêm tính năng",
+   "tokens": 28000,
+   "ver": "270101fb1",
+   "files": 10,
+   "additions": 1527,
+   "deletions": 9
+  },
+  {
+   "hash": "0ec46d7",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-01T17:35:46+07:00",
+   "message": "Dọn sạch thư mục gốc, gom tư liệu Facebook và cập nhật README [loai:Refactor] [tokens:15000] [ver:270101fb1]",
+   "loai": "Refactor",
+   "tokens": 15000,
+   "ver": "270101fb1",
+   "files": 18,
+   "additions": 23,
+   "deletions": 144
+  },
   {
    "hash": "e13a0ba",
    "agent": "Antigravity",
@@ -6477,32 +6503,6 @@
    "files": 3,
    "additions": 8,
    "deletions": 3
-  },
-  {
-   "hash": "019cb5c",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T17:49:15+07:00",
-   "message": "Duyet Nhat Ky: ghi lai ly do that bai ngay tren ban ghi (thay vi toast bay mat)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 13,
-   "deletions": 3
-  },
-  {
-   "hash": "420d349",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T17:45:42+07:00",
-   "message": "Job pc-tra-ca: doc cau hinh du-lieu/pc-tra-cfg.json, tra nhieu nguoi mot luot",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 2,
-   "additions": 14,
-   "deletions": 11
   }
  ]
 }
