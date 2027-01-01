@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-01T16:25:40.910Z",
+ "generated": "2027-01-01T17:07:00.394Z",
  "repo": "zentea-qlch",
- "appVer": "270101fb8",
+ "appVer": "270101theme1",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "698d5b2",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-02T00:05:44+07:00",
+   "message": "Đổi toàn bộ giao diện sang tông Xanh dương hiện đại & Trắng sạch (bỏ hết xanh lá ZEN) + thêm thẻ Kho Content Facebook độc lập trên trang chọn Rin [loai:Refactor] [tokens:12000] [ver:270101theme1]",
+   "loai": "Refactor",
+   "tokens": 12000,
+   "ver": "270101theme1",
+   "files": 8,
+   "additions": 144,
+   "deletions": 103
+  },
   {
    "hash": "9ced906",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 45,
    "deletions": 0
-  },
-  {
-   "hash": "fcda825",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-03T08:22:12+07:00",
-   "message": "Tin Zalo bi AI doc hong khong con bi vut: xep hang tu thu lai + job nk-hang-cho",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 71,
-   "deletions": 1
   }
  ]
 }
