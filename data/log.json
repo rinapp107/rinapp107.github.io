@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-01T15:53:59.940Z",
+ "generated": "2027-01-01T16:19:53.447Z",
  "repo": "zentea-qlch",
- "appVer": "270101fb6",
+ "appVer": "270101fb7",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "4f37a02",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-01T23:11:54+07:00",
+   "message": "Thêm tính năng AI Kiểm tra & Đánh giá Fanpage thật qua Meta Graph API (đọc 25 bài + tương tác + áp dụng chiến lược 1 bấm) và tự chuyển User Token sang Page Token [loai:Thêm tính năng] [tokens:16000] [ver:270101fb7]",
+   "loai": "Thêm tính năng",
+   "tokens": 16000,
+   "ver": "270101fb7",
+   "files": 6,
+   "additions": 323,
+   "deletions": 18
+  },
   {
    "hash": "1c0097a",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 2,
    "additions": 37,
    "deletions": 0
-  },
-  {
-   "hash": "3115bf9",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-03T08:16:18+07:00",
-   "message": "Job pc-tra-ca: in them trang thai/ca ho so cua nhan vien",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 2,
-   "additions": 2,
-   "deletions": 1
   }
  ]
 }
