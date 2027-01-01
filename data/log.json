@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-01T17:36:01.018Z",
+ "generated": "2027-01-01T17:48:31.844Z",
  "repo": "zentea-qlch",
- "appVer": "270102route1",
+ "appVer": "270102studio1",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "4b900a0",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-02T00:48:11+07:00",
+   "message": "Nang cap trang chu inrr.mtr Studio tran man hinh kieu Architectural Bento, Dark Mode va luot muot [loai:Thêm tính năng] [tokens:12000] [ver:270102studio1]",
+   "loai": "Thêm tính năng",
+   "tokens": 12000,
+   "ver": "270102studio1",
+   "files": 5,
+   "additions": 663,
+   "deletions": 245
+  },
   {
    "hash": "a55e0bd",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 2,
    "deletions": 2
-  },
-  {
-   "hash": "f9aad53",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-03T08:44:30+07:00",
-   "message": "Them endpoint nk-hang-cho-don: uu tien hang cho theo chi nhanh, bo tin rac",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 30,
-   "deletions": 0
   }
  ]
 }
