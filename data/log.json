@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-01T16:19:53.447Z",
+ "generated": "2027-01-01T16:25:40.910Z",
  "repo": "zentea-qlch",
- "appVer": "270101fb7",
+ "appVer": "270101fb8",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "9ced906",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-01T23:24:56+07:00",
+   "message": "Thêm màn hình chính Hôm nay AI soạn & khung chat trao đổi trực tiếp trên từng bài (tự đổi luồng mới, sửa chữ, vẽ ảnh mới đóng dấu) [loai:Thêm tính năng] [tokens:18000] [ver:270101fb8]",
+   "loai": "Thêm tính năng",
+   "tokens": 18000,
+   "ver": "270101fb8",
+   "files": 6,
+   "additions": 321,
+   "deletions": 18
+  },
   {
    "hash": "4f37a02",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 71,
    "deletions": 1
-  },
-  {
-   "hash": "ddc572d",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-03T08:17:26+07:00",
-   "message": "Them job nk-tim: tra ban ghi Nhat Ky theo ten NV moi chi nhanh, moi trang thai",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 2,
-   "additions": 37,
-   "deletions": 0
   }
  ]
 }
