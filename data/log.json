@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-01T17:14:30.958Z",
+ "generated": "2027-01-01T17:27:55.663Z",
  "repo": "zentea-qlch",
- "appVer": "270102home1",
+ "appVer": "270102ico1",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "86b5ce6",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-02T00:27:32+07:00",
+   "message": "Them favicon monogram inrr.mtr (R an i-n-r) thay the icon ZENTEA cu [loai:Thêm tính năng] [tokens:6000] [ver:270102ico1]",
+   "loai": "Thêm tính năng",
+   "tokens": 6000,
+   "ver": "270102ico1",
+   "files": 6,
+   "additions": 21,
+   "deletions": 3
+  },
   {
    "hash": "117e5dd",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 66,
    "deletions": 3
-  },
-  {
-   "hash": "3e9d347",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-03T08:31:02+07:00",
-   "message": "Job nk-doi-soat: do dung duong dan kho tin zalo-inbox.json",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 1,
-   "deletions": 1
   }
  ]
 }
