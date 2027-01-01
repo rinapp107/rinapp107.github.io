@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-01T15:13:51.216Z",
+ "generated": "2027-01-01T15:29:12.338Z",
  "repo": "zentea-qlch",
- "appVer": "270101fb4",
+ "appVer": "270101fb5",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "450dd5c",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-01T22:28:43+07:00",
+   "message": "Thêm cắt bỏ logo nguồn góc dưới và tự đóng dấu độc quyền #Toiladanbienhoa - irrn.mtr cho ảnh AI & kho ảnh Facebook [loai:Thêm tính năng] [tokens:14000] [ver:270101fb5]",
+   "loai": "Thêm tính năng",
+   "tokens": 14000,
+   "ver": "270101fb5",
+   "files": 6,
+   "additions": 222,
+   "deletions": 27
+  },
   {
    "hash": "4f1b5fe",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 57,
    "deletions": 3
-  },
-  {
-   "hash": "fc74567",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-02T18:17:52+07:00",
-   "message": "Job nk-pending-cn16: in them ghi chu/ly do/ngay tao de truy nguon ban ghi hong",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 1,
-   "deletions": 1
   }
  ]
 }
