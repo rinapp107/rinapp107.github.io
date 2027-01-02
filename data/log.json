@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-02T10:47:49.103Z",
+ "generated": "2027-01-02T11:22:39.328Z",
  "repo": "zentea-qlch",
- "appVer": "270102hinh1",
+ "appVer": "270102nha1",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "a9a64ad",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2027-01-02T18:22:13+07:00",
+   "message": "Trang chủ mới dạng khung ảnh + 5 kênh khác, nút Ưng/Không ưng và sửa nhanh hình AI [loai:Thêm tính năng] [tokens:90000] [ver:270102nha1]",
+   "loai": "Thêm tính năng",
+   "tokens": 90000,
+   "ver": "270102nha1",
+   "files": 8,
+   "additions": 377,
+   "deletions": 740
+  },
   {
    "hash": "f4d40bd",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 51,
    "deletions": 0
-  },
-  {
-   "hash": "fa1c07a",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-05T19:41:07+07:00",
-   "message": "Man hinh Tin Nhan Hen Gio: dat truoc noi dung + gio, may chu tu gui",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 195,
-   "deletions": 3
   }
  ]
 }
