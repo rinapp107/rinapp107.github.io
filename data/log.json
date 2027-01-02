@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-02T07:52:12.827Z",
+ "generated": "2027-01-02T08:04:28.052Z",
  "repo": "zentea-qlch",
- "appVer": "270102duyet1",
+ "appVer": "270102cong1",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "8053860",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2027-01-02T15:04:03+07:00",
+   "message": "Kho Content: cổng chọn kênh khung vuông lớn, ảnh bìa kênh, sửa gán nhầm kênh [loai:Thêm tính năng] [tokens:90000] [ver:270102cong1]",
+   "loai": "Thêm tính năng",
+   "tokens": 90000,
+   "ver": "270102cong1",
+   "files": 6,
+   "additions": 176,
+   "deletions": 122
+  },
   {
    "hash": "04a3474",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 2,
    "additions": 5,
    "deletions": 2
-  },
-  {
-   "hash": "c244aa2",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-04T17:39:21+07:00",
-   "message": "Job nk-truy-cc: xemMau in them pho ban ghi cham cong theo thang",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 2,
-   "additions": 7,
-   "deletions": 1
   }
  ]
 }
