@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-01T18:48:11.070Z",
+ "generated": "2027-01-02T02:10:13.326Z",
  "repo": "zentea-qlch",
- "appVer": "270102cfimg2",
+ "appVer": "270102fbnews2",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "05d0a5e",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-02T09:09:52+07:00",
+   "message": "Sua loi fmtLuc hien thi tab Tin Bien Hoa, quet RSS song song va them Dong Nai Online [loai:Fix bug] [tokens:5000] [ver:270102fbnews2]",
+   "loai": "Fix bug",
+   "tokens": 5000,
+   "ver": "270102fbnews2",
+   "files": 4,
+   "additions": 20,
+   "deletions": 16
+  },
   {
    "hash": "2640703",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 1,
    "deletions": 1
-  },
-  {
-   "hash": "141551e",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-03T10:09:00+07:00",
-   "message": "NHO LT: ca ho tro khong con bi cong vao gio nho lam the (web + Excel)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 3,
-   "additions": 12,
-   "deletions": 5
   }
  ]
 }
