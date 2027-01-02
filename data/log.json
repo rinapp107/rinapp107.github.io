@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-02T03:08:28.393Z",
+ "generated": "2027-01-02T03:16:30.967Z",
  "repo": "zentea-qlch",
  "appVer": "270102fbsan1",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "5a729cd",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-02T10:16:09+07:00",
+   "message": "Sua tu dong chuyen User Token sang Page Token khi Meta bao loi #100 nonexisting field category [loai:Fix bug] [tokens:3500] [ver:270102fbsan1]",
+   "loai": "Fix bug",
+   "tokens": 3500,
+   "ver": "270102fbsan1",
+   "files": 1,
+   "additions": 5,
+   "deletions": 4
+  },
   {
    "hash": "c3e7977",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 3,
    "additions": 37,
    "deletions": 3
-  },
-  {
-   "hash": "f81770f",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-03T16:53:15+07:00",
-   "message": "Theo doi suc khoe ket noi Zalo: do /friends dinh ky, endpoint /api/zalo/suc-khoe",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 1,
-   "additions": 61,
-   "deletions": 0
   }
  ]
 }
