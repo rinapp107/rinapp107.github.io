@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-02T06:30:11.304Z",
+ "generated": "2027-01-02T07:52:12.827Z",
  "repo": "zentea-qlch",
- "appVer": "270102kenh1",
+ "appVer": "270102duyet1",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "04a3474",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2027-01-02T14:51:51+07:00",
+   "message": "Khoá duyệt Kho Content: AI soạn, chỉ bài có người duyệt mới được đăng [loai:Fix bug] [tokens:60000] [ver:270102duyet1]",
+   "loai": "Fix bug",
+   "tokens": 60000,
+   "ver": "270102duyet1",
+   "files": 6,
+   "additions": 317,
+   "deletions": 109
+  },
   {
    "hash": "cd2d829",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 2,
    "additions": 7,
    "deletions": 1
-  },
-  {
-   "hash": "0fbe125",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-04T17:38:19+07:00",
-   "message": "Job nk-truy-cc: doi chieu dung mang records cua time-clock-records",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 2,
-   "additions": 13,
-   "deletions": 7
   }
  ]
 }
