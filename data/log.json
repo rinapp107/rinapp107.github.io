@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-02T04:16:01.859Z",
+ "generated": "2027-01-02T06:30:11.304Z",
  "repo": "zentea-qlch",
- "appVer": "270102brand2",
+ "appVer": "270102kenh1",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "cd2d829",
+   "agent": "Antigravity",
+   "author": "Antigravity",
+   "date": "2027-01-02T13:29:47+07:00",
+   "message": "Phân chia Kênh 2 tầng (Tổng quan + Không gian riêng từng kênh, loaiKenh, KIEU_KENH) theo kế hoạch Claude Pro [loai:Thêm tính năng] [tokens:24000] [ver:270102kenh1]",
+   "loai": "Thêm tính năng",
+   "tokens": 24000,
+   "ver": "270102kenh1",
+   "files": 7,
+   "additions": 783,
+   "deletions": 214
+  },
   {
    "hash": "6437f1e",
    "agent": "Antigravity",
@@ -6490,19 +6503,6 @@
    "files": 2,
    "additions": 13,
    "deletions": 7
-  },
-  {
-   "hash": "687d040",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-04T17:37:16+07:00",
-   "message": "Them job nk-truy-cc: truy ca co lich nhung khong co du lieu cham cong",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 2,
-   "additions": 52,
-   "deletions": 0
   }
  ]
 }
