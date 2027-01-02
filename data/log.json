@@ -1,9 +1,22 @@
 {
- "generated": "2027-01-02T08:04:28.052Z",
+ "generated": "2027-01-02T08:29:46.259Z",
  "repo": "zentea-qlch",
- "appVer": "270102cong1",
+ "appVer": "270102viec1",
  "totalCommits": 500,
  "commits": [
+  {
+   "hash": "e9418c2",
+   "agent": "Claude Code",
+   "author": "Claude Code",
+   "date": "2027-01-02T15:29:26+07:00",
+   "message": "Kho Content: Giao việc cho Claude (kế hoạch, viết, Gemini vẽ, chờ anh duyệt), sửa giờ bài kế [loai:Thêm tính năng] [tokens:110000] [ver:270102viec1]",
+   "loai": "Thêm tính năng",
+   "tokens": 110000,
+   "ver": "270102viec1",
+   "files": 7,
+   "additions": 460,
+   "deletions": 30
+  },
   {
    "hash": "8053860",
    "agent": "Claude Code",
@@ -6490,19 +6503,6 @@
    "files": 1,
    "additions": 119,
    "deletions": 0
-  },
-  {
-   "hash": "66b74ff",
-   "agent": "Claude Code",
-   "author": "Claude Code",
-   "date": "2026-09-04T17:40:16+07:00",
-   "message": "Job nk-truy-cc: doi chieu cham cong xuyen chi nhanh (NV bam o CH khac)",
-   "loai": null,
-   "tokens": null,
-   "ver": null,
-   "files": 2,
-   "additions": 5,
-   "deletions": 2
   }
  ]
 }
